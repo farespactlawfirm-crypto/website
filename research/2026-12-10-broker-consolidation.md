@@ -1,0 +1,7 @@
+# Insurance broker consolidation — 2026-12-10
+
+Inspected six draft HTML files. All had self-canonicals, reciprocal language pairs and noindex,nofollow. The CBB hub and insurance company guides in both languages already link to `/insurance-broker-license` and `/ar-insurance-broker-license`; sitemap.xml contains no broker URL. Select these two existing linked routes as the proposed primary pair, not based on unverified traffic.
+
+Four alternate draft files (cbb-insurance-broker-license and insurance-broker-license-bahrain, both languages) now canonicalize to the matching-language primary route and omit their conflicting hreflang clusters. All four were fetched after writing and verified byte-for-byte against intended content; CSS and noindex preserved. No body copy removed. Commits f94466e, eaf00f0, 6d68e66, e85f30c.
+
+Before release: merge unique preparation checklist, ownership, premium flow, professional indemnity verification and FAQ material into the primary pair; validate against current CBB Volume 3 AU (historical July 2023 reference in existing drafts is not confirmation of current law). Obtain Fares approval. Audit all incoming links and hosting redirects, then retire alternate routes with appropriate permanent redirects if supported; include only approved primary URLs in production sitemap. Canonical plus noindex is temporary draft housekeeping, not a production indexing strategy. No live mobile, Search Console, external link or competitor verification performed this round. No main or production sitemap changes.
