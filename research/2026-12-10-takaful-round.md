@@ -1,0 +1,7 @@
+# Takaful round — 2026-12-10
+
+Created cbb-takaful-license.html and ar-cbb-takaful-license.html using existing insurance templates. Both noindex/nofollow; reciprocal alternate tags and language links. Six static checks per page passed: robots, language link, telephone, unchanged CSS, two source URLs. No browser or external link tests performed.
+
+Sources inspected: https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_TA_Apr_2014.pdf#page=9 (TA-2.1); https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_CA_April_2023.pdf#page=51 (CA-8.1). Historical files, not verified current consolidated law. Capital, fees, authorisation and governance remain review gates.
+
+GitHub compare confirmed backup/pre-cbb-expansion-20261209 identical to main at 378b11c4c3a33261b378ea22175df7d99b9073a5 before edits. Draft was 26 commits ahead, 0 behind, with 24 HTML additions and two research logs. Three overlapping broker pairs remain; recommend cbb-insurance-broker-license as primary, merge useful content and update references before removing duplicates. No deletion or production change in this round. Existing insurance and payment guides already present; expand rather than duplicate. Next: reinsurance/retakaful, broker consolidation, live rulebook verification, browser tests, competitor research and Search Console. Production sitemap unchanged pending Fares approval.
