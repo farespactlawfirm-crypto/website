@@ -20,3 +20,12 @@ Sources:
 - https://cbben.thomsonreuters.com/sites/default/files/net_file_store/CBB_Vol3_ALFForm_Oct2008.pdf#page=2 (historical form; April payment schedule conflicts with December schedule in later AU-6.3.1)
 
 Do not treat recently indexed old PDFs as current law. Verify consolidated AU-6 and current ALF form before quoting fees or deadlines to clients. Foreign shareholding percentage remains unresolved; legal form restrictions do not establish nationality restrictions. No publication or sitemap change authorized by this audit.
+
+## Supplemental audit — 11 December 2026
+The October 2020 AU compilation, section dated July 2013, also specifies the appointed representative fee payable by the licensed principal (AU-6.3.6A–C): BHD 25 for an individual; BHD 500/1,000/1,500 for incorporated representatives with 1–10, 11–20, or more than 20 designated individuals, respectively, measured at the previous year end. Historical only.
+
+AU-6.3.7–10 defines the expense base using audited accounts, excluding training, charitable donations, CBB fees and non-executive directors’ remuneration; depreciation, provisions, interest and dividends are not included. AU-6.3.11–11B specifies 15 October for ALF submission and 15 September for direct-debit authorisation, distinct from the 1 December payment date. The October 2012 ALF form still refers to April, reinforcing the need to obtain the current form rather than use archived instructions.
+
+Sources: https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_AU_Oct_2020.pdf#page=65 and https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_AU_Oct_2020.pdf#page=66 ; https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_Reporting_Forms_ALF_Form_Oct_2012.pdf#page=2 . Current consolidated rules not verified.
+
+Calculation checks (historical AU-6.3.4; adjusted expense base): BHD 100,000 → 500; 400,000 → 1,000; 2,000,000 → 3,000. Formula min(3000,max(500,expenses*0.0025)).
