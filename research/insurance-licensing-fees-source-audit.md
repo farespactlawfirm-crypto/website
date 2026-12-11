@@ -29,3 +29,11 @@ AU-6.3.7–10 defines the expense base using audited accounts, excluding trainin
 Sources: https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_AU_Oct_2020.pdf#page=65 and https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_AU_Oct_2020.pdf#page=66 ; https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_Reporting_Forms_ALF_Form_Oct_2012.pdf#page=2 . Current consolidated rules not verified.
 
 Calculation checks (historical AU-6.3.4; adjusted expense base): BHD 100,000 → 500; 400,000 → 1,000; 2,000,000 → 3,000. Formula min(3000,max(500,expenses*0.0025)).
+
+## Reconciliation of archived payment instructions — 11 December 2026
+The October 2014 ALF form (instructions p. 1) confirms the December 1 payment and October 15 filing deadlines for the preceding year, superseding the April timetable in the older forms for historical comparison. It also distinguishes direct debit for licensees from deposit/transfer for registered actuaries and loss adjusters. This resolves the apparent historical form discrepancy, not the question of current validity.
+Source: https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_Reporting_Forms_ALF_Form_Oct_2014_updated.pdf#page=2
+
+The October 2020 AU compilation, p. 67 (section dated July 2013), distinguishes first-year fees: AU-6.3.12 prorates insurance firm fees by complete remaining months; AU-6.3.12A requires the full BHD 500 floor for new expense-based licensees; AU-6.3.13 requires full fees for newly registered actuaries, individual loss adjusters and appointed representatives; AU-6.3.14 prorates incorporated loss adjusters subject to BHD 250 minimum. AU-6.3.17 provides no refund for remaining months on cancellation; AU-6.3.18 addresses sanctions for noncompliance. Historical examples: six complete months for a non-captive insurer = BHD 3,000; new expense-based broker = BHD 500; one complete month for incorporated loss adjuster = BHD 250 after minimum. Do not use the older 2008 prorated broker floor rule.
+Source: https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_3_AU_Oct_2020.pdf#page=67
+Current consolidated rules and current forms remain unverified; internal review only.
