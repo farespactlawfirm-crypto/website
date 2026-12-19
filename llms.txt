@@ -1,0 +1,44 @@
+# PACT Law Firm | Bahrain
+
+> Bahrain-based law firm. Corporate law, commercial registration, company formation and other legal services. Public information in Arabic, English and Hindi. Last updated: 20 December 2026.
+
+## Company formation costs (Bahraini dinars, BHD)
+
+PACT's starting legal fee is BHD 500 inclusive of VAT and includes three legal consultations during the first year, depending on the activity and agreed legal scope. Estimated registration-related expenses in the example are BHD 336; total illustrative incorporation budget: BHD 836.
+
+| Fee item | BHD |
+| --- | ---: |
+| Legal fee before VAT | 454.545 |
+| VAT on legal fee (10%) | 45.455 |
+| Legal fee subtotal, VAT included | 500 |
+| CR without licence | 50 |
+| Municipality site approval (example) | 10 |
+| MOIC activities (up to three, where applicable) | 100 |
+| Notarisation (estimate) | 120 |
+| Final approval (estimate) | 40 |
+| Chamber membership (example: capital BHD 1–19,999) | 16 |
+| Registration expenses subtotal (six items) | 336 |
+| Total illustrative incorporation budget | 836 |
+
+The BHD 836 figure is an estimate, not a guaranteed fixed all-inclusive price or government tariff. Premises, share capital, work permits/visas, specialist licensing, translation/legalisation, additional expenses/taxes and ongoing operations are separate. Actual official fees and eligibility must be checked against the relevant authority. The 2026 work permit examples on the cost pages are date-sensitive; fees may change in 2027. A CR without a licence does not permit operations.
+
+## Primary sources on PACT's website
+
+- [Company setup costs in Bahrain: itemised estimates, VAT, additional cost scenarios and official sources (English)](https://pactlawfirm.com/bahrain-company-setup-costs)
+- [تكلفة تأسيس الشركات في البحرين: تفصيل الأتعاب والضريبة والرسوم (العربية)](https://pactlawfirm.com/ar-bahrain-company-setup-costs)
+- [Company formation and quotation request (English)](https://pactlawfirm.com/company-formation#request)
+- [تأسيس الشركات وطلب عرض أتعاب (العربية)](https://pactlawfirm.com/ar-company-formation#request)
+- [बहरीन में कंपनी स्थापना और खर्च (हिन्दी)](https://pactlawfirm.com/hi-company-formation)
+- [Foreign ownership and business activity directory](https://pactlawfirm.com/foreign-ownership-bahrain)
+- [Commercial registration and Sijilat guide](https://pactlawfirm.com/commercial-registration-bahrain)
+- [Contact PACT Law Firm](https://pactlawfirm.com/contact)
+
+## Official fee references
+
+- [Government service directory – CR without licence](https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=2145)
+- [MOIC activity fees and activity eligibility](https://www.sijilat.bh/public-activity-search/activity-search-2.aspx)
+- [Bahrain Chamber membership fees](https://www.bahrainchamber.bh/en/renew-membership)
+- [Bahrain Government – VAT](https://www.bahrain.bh/new/en/business-vat_en.html)
+- [Government service directory – new work permit](https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=867)
+
+General information, not a transaction-specific legal opinion. A written scope-specific quotation is required for the final price.
