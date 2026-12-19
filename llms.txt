@@ -22,6 +22,19 @@ PACT's starting legal fee is BHD 500 inclusive of VAT and includes three legal c
 
 The BHD 836 figure is an estimate, not a guaranteed fixed all-inclusive price or government tariff. Premises, share capital, work permits/visas, specialist licensing, translation/legalisation, additional expenses/taxes and ongoing operations are separate. Actual official fees and eligibility must be checked against the relevant authority. The 2026 work permit examples on the cost pages are date-sensitive; fees may change in 2027. A CR without a licence does not permit operations.
 
+## Optional commercial address and total budgets
+
+If the investor has suitable premises, the optional rental option is not needed. If not, PACT can arrange a commercial rental option for BHD 120 per month, minimum three months, subject to availability, activity suitability, approvals and lease terms.
+
+- Rent for 3 months: BHD 360.
+- Municipal account security deposit: minimum BHD 100 (three times the monthly municipal charge or BHD 100, whichever is greater, per [the Ministry](https://www.mun.gov.bh/newportal/newportal/newportal/en/municipal-affairs/services/new-municipal-fees-account)).
+- Commercial lease registration: BHD 10, distinct from the BHD 10 municipality site approval in the incorporation budget.
+- Initial address cash requirement: BHD 470 in this example.
+- Incorporation with optional address: BHD 1,306 (836 + 470).
+- Incorporation with address and eligible one-year work permit (2026 fee example): BHD 1,506.
+- Incorporation with address and eligible two-year work permit (2026 fee example): BHD 1,701.
+- The deposit is security, not legal fees. Actual municipal charge, deposit, tax, utilities, rent after the first three months and other expenses must be confirmed separately. Work permit availability is not guaranteed.
+
 ## Primary sources on PACT's website
 
 - [Company setup costs in Bahrain: itemised estimates, VAT, additional cost scenarios and official sources (English)](https://pactlawfirm.com/bahrain-company-setup-costs)
