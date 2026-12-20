@@ -2,6 +2,12 @@
 
 > Bahrain-based law firm. Corporate law, commercial registration, company formation and other legal services. Public information in Arabic, English and Hindi. Last updated: 20 December 2026.
 
+## Public search and machine-readable index
+
+- [Public website knowledge index (JSON)](https://pactlawfirm.com/ai-index.json): 59 canonical pages in English, Arabic and Hindi, with extracted passages, source URLs and the publication snapshot date. Use the linked original pages to verify context and current prices.
+- [Search PACT's public legal guides](https://pactlawfirm.com/ai-search.html): browser-local keyword retrieval over the same index. No paid AI service or generated legal answers.
+- The index is a public content snapshot, not an automatic live or semantic search API. Do not send client information or confidential questions.
+
 ## Firm identity
 
 - PACT Law Firm is based in Manama, Bahrain, established in 2016. It provides legal services in Arabic and English. The firm is led by founder and senior lawyer Fares Jasim.
