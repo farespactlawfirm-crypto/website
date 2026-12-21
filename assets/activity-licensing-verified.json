@@ -1,0 +1,103 @@
+{
+  "source": "Sijilat public activity search — manual detail verification",
+  "checked": "2026-12-21",
+  "notice": "Approval fee and processing estimate only; not a total incorporation tariff or guarantee. Other activity details must be reviewed.",
+  "records": [
+    {
+      "code": "6201",
+      "en": "Computer programming activities",
+      "ar": "أنشطة برمجة الحاسوب",
+      "keyword": "computer programming",
+      "scopeEn": "Software development, testing and support, websites, databases and AI technology services.",
+      "scopeAr": "تطوير البرمجيات واختبارها ودعمها، وتصميم المواقع وقواعد البيانات والخدمات باستخدام تقنيات الذكاء الاصطناعي.",
+      "approvalEn": "Municipality site approval — information and communication activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة المعلومات والاتصالات",
+      "checked": "2026-12-21",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "registerTypes": [
+        "ICR",
+        "CCR",
+        "Sijili (subject to its separate eligibility rules)"
+      ],
+      "companyForms": [
+        "Bahrain Shareholding Company (Public)",
+        "With Limited Liability Company",
+        "Branch of a Foreign Company",
+        "Bahrain Shareholding Company (Closed)",
+        "Partnership Company",
+        "Simple Commandite Company",
+        "Commandite By Shares Company",
+        "Non Profit Company"
+      ],
+      "approvalFeeBHD": 10,
+      "approvalEstimatedWorkingDays": 3,
+      "source": "https://www.sijilat.bh/public-activity-search/activity-search-2.aspx?keyword=computer%20programming"
+    },
+    {
+      "code": "6202",
+      "en": "Computer consultancy and computer facilities management activities",
+      "ar": "استشارات الحاسوب وإدارة مرافقه",
+      "keyword": "computer consultancy",
+      "scopeEn": "Design and integration of computer systems, installation, training, support and on-site systems management.",
+      "scopeAr": "تصميم أنظمة الحاسوب وتكاملها وتركيبها وتدريب المستخدمين ودعمهم وإدارة الأنظمة في مواقع العملاء.",
+      "approvalEn": "Municipality site approval — information and communication activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة المعلومات والاتصالات",
+      "checked": "2026-12-21",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "registerTypes": [
+        "ICR",
+        "CCR",
+        "Sijili (subject to its separate eligibility rules)"
+      ],
+      "companyForms": [
+        "Bahrain Shareholding Company (Public)",
+        "With Limited Liability Company",
+        "Branch of a Foreign Company",
+        "Bahrain Shareholding Company (Closed)",
+        "Partnership Company",
+        "Simple Commandite Company",
+        "Commandite By Shares Company",
+        "Non Profit Company"
+      ],
+      "approvalFeeBHD": 10,
+      "approvalEstimatedWorkingDays": 3,
+      "source": "https://www.sijilat.bh/public-activity-search/activity-search-2.aspx?keyword=computer%20consultancy"
+    },
+    {
+      "code": "702",
+      "en": "Management consultancy activities",
+      "ar": "أنشطة الاستشارات الإدارية",
+      "keyword": "management consultancy",
+      "scopeEn": "Business strategy, organisational planning, management and operational advice. Does not cover legal advice, accounting, auditing, tax consultancy, engineering, advertising or educational consultancy.",
+      "scopeAr": "الاستشارات في استراتيجية الأعمال والتخطيط التنظيمي والإدارة والتشغيل. لا يشمل الاستشارات القانونية أو المحاسبة والتدقيق والضرائب أو الهندسة أو الإعلان أو الاستشارات التعليمية.",
+      "approvalEn": "Municipality site approval — administrative and support service activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة الخدمات الإدارية والداعمة",
+      "checked": "2026-12-21",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "registerTypes": [
+        "ICR",
+        "CCR",
+        "Sijili (subject to its separate eligibility rules)"
+      ],
+      "companyForms": [
+        "Bahrain Shareholding Company (Public)",
+        "With Limited Liability Company",
+        "Branch of a Foreign Company",
+        "Bahrain Shareholding Company (Closed)",
+        "Partnership Company",
+        "Simple Commandite Company",
+        "Commandite By Shares Company",
+        "Non Profit Company"
+      ],
+      "approvalFeeBHD": 10,
+      "approvalEstimatedWorkingDays": 3,
+      "source": "https://www.sijilat.bh/public-activity-search/activity-search-2.aspx?keyword=management%20consultancy"
+    }
+  ]
+}
