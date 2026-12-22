@@ -4,7 +4,7 @@
 
 ## Public search and machine-readable index
 
-- [Public website knowledge index (JSON)](https://pactlawfirm.com/ai-index.json): 59 canonical pages in English, Arabic and Hindi, with extracted passages, source URLs and the publication snapshot date. Use the linked original pages to verify context and current prices.
+- [Public website knowledge index (JSON)](https://pactlawfirm.com/ai-index.json): 69 canonical pages in English, Arabic and Hindi, with extracted passages, source URLs and the publication snapshot date. Use the linked original pages to verify context and current prices.
 - [Search PACT's public legal guides](https://pactlawfirm.com/ai-search): browser-local keyword retrieval over the same index. No paid AI service or generated legal answers.
 - The index is a public content snapshot, not an automatic live or semantic search API. Do not send client information or confidential questions.
 
@@ -79,3 +79,15 @@ The investor may already have suitable premises, arrange premises independently,
 - [Government service directory – new work permit](https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=867)
 
 General information, not a transaction-specific legal opinion. A written scope-specific quotation is required for the final price.
+
+## Aviation, maritime and international trade law
+
+Legal consultation and public guidance for air transport licensing, IATA travel and cargo agents, passenger rights, maritime licensing and ship registration, freight and international sale contracts. Distinguish statutory licences and treaties from industry or contractual rules. The individual pages link to primary sources and contain practical questions and answers.
+
+- [Aviation, Maritime & International Trade Law in Bahrain (English)](https://pactlawfirm.com/aviation-maritime-trade) · [قانون الطيران والملاحة البحرية والتجارة الدولية في البحرين (العربية)](https://pactlawfirm.com/ar-aviation-maritime-trade)
+- [Aviation Law, Civil Aviation Licensing & IATA in Bahrain (English)](https://pactlawfirm.com/aviation-law-bahrain) · [قانون الطيران المدني وتراخيص الطيران واعتماد IATA في البحرين (العربية)](https://pactlawfirm.com/ar-aviation-law-bahrain)
+- [Air Passenger Rights in Bahrain | Flight & Baggage Claims (English)](https://pactlawfirm.com/air-passenger-rights-bahrain) · [حقوق المسافرين في البحرين | تعويضات الرحلات والأمتعة (العربية)](https://pactlawfirm.com/ar-air-passenger-rights-bahrain)
+- [Maritime & Shipping Law in Bahrain | Vessel and Port Licensing (English)](https://pactlawfirm.com/maritime-shipping-law-bahrain) · [القانون البحري والملاحة والشحن وتراخيص السفن في البحرين (العربية)](https://pactlawfirm.com/ar-maritime-shipping-law-bahrain)
+- [International Trade, Cargo & Logistics Law in Bahrain (English)](https://pactlawfirm.com/international-trade-cargo-law-bahrain) · [قانون التجارة الدولية والشحن والخدمات اللوجستية في البحرين (العربية)](https://pactlawfirm.com/ar-international-trade-cargo-law-bahrain)
+
+The public guides are general information reviewed on 22 December 2026, not individual legal advice or guaranteed compensation or approvals.
