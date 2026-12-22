@@ -1594,7 +1594,7 @@
       "sijilatId": "200030",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200030#iframe",
-      "detailReviewed": false
+      "detailReviewed": true
     },
     {
       "code": "6312",
@@ -1602,7 +1602,7 @@
       "sijilatId": "200031",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200031#iframe",
-      "detailReviewed": false
+      "detailReviewed": true
     },
     {
       "code": "6399",
