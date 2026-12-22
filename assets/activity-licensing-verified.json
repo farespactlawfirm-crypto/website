@@ -1,7 +1,7 @@
 {
   "source": "Sijilat public activity search — manual detail verification",
-  "checked": "2026-12-21",
-  "notice": "Approval fee and processing estimate only; not a total incorporation tariff or guarantee. Other activity details must be reviewed.",
+  "checked": "2026-12-22",
+  "notice": "Independently reviewed individual approval records. Approval fees and estimated times are not complete incorporation tariffs or guarantees. The detailed fees of other activities remain unverified.",
   "records": [
     {
       "code": "6201",
@@ -33,7 +33,7 @@
       ],
       "approvalFeeBHD": 10,
       "approvalEstimatedWorkingDays": 3,
-      "source": "https://www.sijilat.bh/public-activity-search/activity-search-2.aspx?keyword=computer%20programming"
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200027#iframe"
     },
     {
       "code": "6202",
@@ -65,7 +65,7 @@
       ],
       "approvalFeeBHD": 10,
       "approvalEstimatedWorkingDays": 3,
-      "source": "https://www.sijilat.bh/public-activity-search/activity-search-2.aspx?keyword=computer%20consultancy"
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200028#iframe"
     },
     {
       "code": "702",
@@ -97,7 +97,105 @@
       ],
       "approvalFeeBHD": 10,
       "approvalEstimatedWorkingDays": 3,
-      "source": "https://www.sijilat.bh/public-activity-search/activity-search-2.aspx?keyword=management%20consultancy"
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200078#iframe"
+    },
+    {
+      "code": "582",
+      "en": "Software publishing",
+      "ar": "نشر البرمجيات",
+      "keyword": "software publishing",
+      "scopeEn": "Publishing ready-made software, including operating systems, applications, games and AI software.",
+      "scopeAr": "نشر البرمجيات الجاهزة، بما في ذلك أنظمة التشغيل والتطبيقات والألعاب وبرمجيات الذكاء الاصطناعي.",
+      "checked": "2026-12-22",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "registerTypes": [
+        "ICR",
+        "CCR",
+        "Sijili (subject to its separate eligibility rules)"
+      ],
+      "approvalEn": "Municipality site approval — information and communication activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة المعلومات والاتصالات",
+      "approvalFeeBHD": 10,
+      "approvalEstimatedDays": 3,
+      "requiredDocumentsListedEn": [
+        "Lease agreement",
+        "Site photos"
+      ],
+      "requiredDocumentsListedAr": [
+        "عقد الإيجار",
+        "صور المقر"
+      ],
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200008#iframe"
+    },
+    {
+      "code": "6209",
+      "en": "Other information technology and computer services",
+      "ar": "أنشطة خدمات تقنية المعلومات والحاسوب الأخرى",
+      "keyword": "other information technology",
+      "scopeEn": "Computer disaster recovery, computer setup and installation of software and computers.",
+      "scopeAr": "خدمات استعادة أنظمة الحاسوب، وإعداد أجهزة الحاسوب وتركيبها والبرمجيات.",
+      "checked": "2026-12-22",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "registerTypes": [
+        "ICR",
+        "CCR"
+      ],
+      "companyForms": [
+        "Bahrain Shareholding Company (Public)",
+        "With Limited Liability Company",
+        "Branch of a Foreign Company",
+        "Bahrain Shareholding Company (Closed)",
+        "Partnership Company",
+        "Simple Commandite Company",
+        "Commandite By Shares Company",
+        "Non Profit Company"
+      ],
+      "approvalEn": "Municipality site approval — information and communication activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة المعلومات والاتصالات",
+      "approvalFeeBHD": 10,
+      "approvalEstimatedDays": 3,
+      "requiredDocumentsListedEn": [
+        "Lease agreement",
+        "Site photos"
+      ],
+      "requiredDocumentsListedAr": [
+        "عقد الإيجار",
+        "صور المقر"
+      ],
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200029#iframe"
+    },
+    {
+      "code": "822",
+      "en": "Call centres",
+      "ar": "أنشطة مراكز الاتصال",
+      "keyword": "call centres",
+      "scopeEn": "Inbound and outbound call centre services, including customer support, sales, marketing and research.",
+      "scopeAr": "خدمات مراكز الاتصالات الواردة والصادرة، بما في ذلك خدمة العملاء والمبيعات والتسويق والبحوث.",
+      "checked": "2026-12-22",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "registerTypes": [
+        "ICR",
+        "CCR"
+      ],
+      "approvalEn": "Municipality site approval — administrative and support activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة الخدمات الإدارية والداعمة",
+      "approvalFeeBHD": 10,
+      "approvalEstimatedDays": 3,
+      "requiredDocumentsListedEn": [
+        "Lease agreement",
+        "Site photos"
+      ],
+      "requiredDocumentsListedAr": [
+        "عقد الإيجار",
+        "صور المقر"
+      ],
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200139#iframe"
     }
   ]
 }
