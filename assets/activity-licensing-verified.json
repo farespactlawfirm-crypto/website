@@ -196,6 +196,95 @@
         "صور المقر"
       ],
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200139#iframe"
+    },
+    {
+      "checked": "2026-12-22",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "registerTypes": [
+        "ICR",
+        "CCR",
+        "Sijili (subject to its separate eligibility rules)"
+      ],
+      "companyForms": [
+        "Bahrain Shareholding Company (Public)",
+        "With Limited Liability Company",
+        "Branch of a Foreign Company",
+        "Bahrain Shareholding Company (Closed)",
+        "Partnership Company",
+        "Simple Commandite Company",
+        "Commandite By Shares Company",
+        "Non Profit Company"
+      ],
+      "approvalEn": "Municipality site approval — information and communication activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة المعلومات والاتصالات",
+      "approvalFeeBHD": 10,
+      "approvalEstimatedWorkingDays": 3,
+      "requiredDocumentsListedEn": [
+        "Lease agreement (after other licensing approvals, where applicable)",
+        "Site photos"
+      ],
+      "requiredDocumentsListedAr": [
+        "عقد الإيجار (بعد الموافقات الأخرى عند الانطباق)",
+        "صور المقر"
+      ],
+      "premisesEn": "Commercial, service or industrial streets; an administrative office may be accepted outside residential areas. Municipal size, parking, cleanliness and storage conditions apply.",
+      "premisesAr": "الشوارع التجارية والخدمية والصناعية؛ وقد يُقبل مكتب إداري خارج المناطق السكنية. تطبق اشتراطات البلدية المتعلقة بالمساحة والمواقف والنظافة والتخزين.",
+      "code": "6311",
+      "en": "Data processing, hosting and related activities",
+      "ar": "معالجة البيانات والاستضافة والأنشطة ذات الصلة",
+      "keyword": "data processing hosting",
+      "scopeEn": "Web, streaming and application hosting; application service provision; data processing, data entry and reports from client-supplied data.",
+      "scopeAr": "استضافة المواقع وتطبيقات البث والتطبيقات، وتوفير خدمات التطبيقات، ومعالجة البيانات وإدخالها وإعداد التقارير من بيانات العملاء.",
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200030#iframe"
+    },
+    {
+      "checked": "2026-12-22",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "registerTypes": [
+        "ICR",
+        "CCR",
+        "Sijili (subject to its separate eligibility rules)"
+      ],
+      "companyForms": [
+        "Bahrain Shareholding Company (Public)",
+        "With Limited Liability Company",
+        "Branch of a Foreign Company",
+        "Bahrain Shareholding Company (Closed)",
+        "Partnership Company",
+        "Simple Commandite Company",
+        "Commandite By Shares Company",
+        "Non Profit Company"
+      ],
+      "approvalEn": "Municipality site approval — information and communication activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة المعلومات والاتصالات",
+      "approvalFeeBHD": 10,
+      "approvalEstimatedWorkingDays": 3,
+      "requiredDocumentsListedEn": [
+        "Lease agreement (after other licensing approvals, where applicable)",
+        "Site photos"
+      ],
+      "requiredDocumentsListedAr": [
+        "عقد الإيجار (بعد الموافقات الأخرى عند الانطباق)",
+        "صور المقر"
+      ],
+      "premisesEn": "Commercial, service or industrial streets; an administrative office may be accepted outside residential areas. Municipal size, parking, cleanliness and storage conditions apply.",
+      "premisesAr": "الشوارع التجارية والخدمية والصناعية؛ وقد يُقبل مكتب إداري خارج المناطق السكنية. تطبق اشتراطات البلدية المتعلقة بالمساحة والمواقف والنظافة والتخزين.",
+      "code": "6312",
+      "en": "Operations of eMarketplaces, websites and web portals",
+      "ar": "تشغيل الأسواق الإلكترونية والمواقع والبوابات الإلكترونية",
+      "keyword": "eMarketplace web portal",
+      "scopeEn": "Operating online marketplaces listing other licensed businesses’ products and services, search portals and online supplier-to-customer platforms. Buying goods to resell through the marketplace is distinct from operating the platform; Sijilat identifies retail sale via the internet (4791) for resale.",
+      "scopeAr": "تشغيل الأسواق الإلكترونية التي تعرض منتجات وخدمات منشآت مرخصة أخرى، وبوابات البحث والمنصات التي تربط الموردين بالعملاء. شراء السلع لإعادة بيعها يختلف عن تشغيل المنصة؛ ويشير سجلات إلى نشاط البيع بالتجزئة عبر الإنترنت (4791) لإعادة البيع.",
+      "notificationEn": "Information Systems Directorate — notification only; activity card shows 0 working days, approval detail does not list a fee or processing estimate.",
+      "notificationAr": "إخطار إدارة نظم المعلومات؛ تعرض بطاقة النشاط صفراً من أيام العمل، ولا تتضمن صفحة تفاصيل الإخطار رسماً أو مدة تقديرية.",
+      "notificationFeeBHD": null,
+      "conditionsEn": "Provide the marketplace URL in Sijilat before business operations; offer an online payment option; list goods and services of licensed, registered establishments; disclose participating sellers.",
+      "conditionsAr": "إدخال رابط السوق الإلكتروني في سجلات قبل التشغيل، وتوفير خيار دفع إلكتروني، وقصر المنتجات والخدمات المدرجة على منشآت مسجلة ومرخصة، والإفصاح عن المنشآت المشاركة في البيع.",
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200031#iframe"
     }
   ]
 }
