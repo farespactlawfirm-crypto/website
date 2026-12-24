@@ -1,6 +1,6 @@
 {
   "source": "Sijilat public activity search — manual detail verification",
-  "checked": "2026-12-22",
+  "checked": "2026-12-24",
   "notice": "Independently reviewed individual approval records. Approval fees and estimated times are not complete incorporation tariffs or guarantees. The detailed fees of other activities remain unverified.",
   "records": [
     {
@@ -285,6 +285,94 @@
       "conditionsEn": "Provide the marketplace URL in Sijilat before business operations; offer an online payment option; list goods and services of licensed, registered establishments; disclose participating sellers.",
       "conditionsAr": "إدخال رابط السوق الإلكتروني في سجلات قبل التشغيل، وتوفير خيار دفع إلكتروني، وقصر المنتجات والخدمات المدرجة على منشآت مسجلة ومرخصة، والإفصاح عن المنشآت المشاركة في البيع.",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200031#iframe"
+    },
+    {
+      "checked": "2026-12-24",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "companyForms": [
+        "Bahrain Shareholding Company (Public)",
+        "With Limited Liability Company",
+        "Branch of a Foreign Company",
+        "Bahrain Shareholding Company (Closed)",
+        "Partnership Company",
+        "Simple Commandite Company",
+        "Commandite By Shares Company",
+        "Non Profit Company"
+      ],
+      "approvalFeeBHD": 10,
+      "approvalEstimatedWorkingDays": 3,
+      "requiredDocumentsListedEn": [
+        "Lease agreement (after other licensing approvals where applicable)",
+        "Photos of premises"
+      ],
+      "requiredDocumentsListedAr": [
+        "عقد الإيجار (بعد الموافقات الأخرى عند الانطباق)",
+        "صور المقر"
+      ],
+      "code": "521-1",
+      "en": "Warehousing and storage",
+      "ar": "المستودعات والتخزين",
+      "keyword": "warehousing storage logistics company",
+      "scopeEn": "Operating storage facilities for goods, including ordinary and refrigerated warehouses, silos, tanks and storage in foreign trade zones.",
+      "scopeAr": "تشغيل مرافق تخزين البضائع، بما فيها المستودعات العادية والمبردة والصوامع والخزانات والتخزين في المناطق التجارية الحرة.",
+      "registerTypes": [
+        "ICR",
+        "CCR"
+      ],
+      "approvalEn": "Municipality site approval — warehousing and storage",
+      "approvalAr": "موافقة البلدية على مقر نشاط المستودعات والتخزين",
+      "premisesEn": "An office may be used as the CR address only if warehousing units are available in industrial or service areas. The operational premises must be suitable in size and comply with municipal rules on boundaries, storage, parking and cleanliness.",
+      "premisesAr": "قد يُقبل مكتب كعنوان للسجل بشرط توافر وحدات تخزين في مناطق صناعية أو خدمية. ويجب ملاءمة مساحة المقر التشغيلي والالتزام بقيود حدود المقر والتخزين ومواقف السيارات والنظافة.",
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200445#iframe"
+    },
+    {
+      "checked": "2026-12-24",
+      "foreignOwnershipPercent": 100,
+      "status": "Not Restricted",
+      "minimumAge": 18,
+      "companyForms": [
+        "Bahrain Shareholding Company (Public)",
+        "With Limited Liability Company",
+        "Branch of a Foreign Company",
+        "Bahrain Shareholding Company (Closed)",
+        "Partnership Company",
+        "Simple Commandite Company",
+        "Commandite By Shares Company",
+        "Non Profit Company"
+      ],
+      "approvalFeeBHD": 10,
+      "approvalEstimatedWorkingDays": 3,
+      "requiredDocumentsListedEn": [
+        "Lease agreement (after other licensing approvals where applicable)",
+        "Photos of premises"
+      ],
+      "requiredDocumentsListedAr": [
+        "عقد الإيجار (بعد الموافقات الأخرى عند الانطباق)",
+        "صور المقر"
+      ],
+      "code": "73101",
+      "en": "Publicity and advertising",
+      "ar": "الدعاية والإعلان",
+      "keyword": "advertising marketing agency company",
+      "scopeEn": "Advertising campaigns, media planning and buying, advertising placement and promotional services. Separate classifications cover public relations, market research, graphic design and other excluded activities.",
+      "scopeAr": "الحملات الإعلانية والتخطيط الإعلامي وشراء المساحات الإعلانية والترويج. وتخضع العلاقات العامة وأبحاث السوق والتصميم الجرافيكي وغيرها من الأنشطة المستثناة لتصنيفات منفصلة.",
+      "registerTypes": [
+        "ICR",
+        "CCR",
+        "Sijili (subject to its separate eligibility rules)"
+      ],
+      "approvalEn": "Municipality site approval — administrative and support service activities",
+      "approvalAr": "موافقة البلدية على مقر أنشطة الخدمات الإدارية والداعمة",
+      "premisesEn": "The CR address can be on commercial, service or industrial streets. An office may be accepted for administrative use outside residential areas, subject to municipal conditions.",
+      "premisesAr": "يمكن تسجيل العنوان في الشوارع التجارية والخدمية والصناعية. وقد يُقبل مكتب إداري خارج المناطق السكنية وفق الاشتراطات البلدية.",
+      "notificationEn": "Directorate of Publication and Press — notification only. The approval detail does not specify a fee; the summary states 0 working days while the detailed record shows 5 days. Confirm the timeline with the authority.",
+      "notificationAr": "إخطار إدارة المطبوعات والنشر؛ لا تتضمن صفحة التفاصيل رسماً محدداً، وتعرض بطاقة النشاط صفراً من أيام العمل بينما تعرض صفحة تفاصيل الإخطار 5 أيام. تُؤكد المدة مع الجهة المختصة.",
+      "notificationFeeBHD": null,
+      "conditionsEn": "Check the media authority's requirements for advertising publications, relevant publication approvals and ISSN where applicable; comply with applicable media and publishing rules.",
+      "conditionsAr": "تُراجع متطلبات الجهة الإعلامية بشأن المطبوعات الإعلانية وموافقات النشر والرقم الدولي للدوريات (ISSN) عند الانطباق، والالتزام بقواعد الإعلام والنشر.",
+      "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200091#iframe"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # PACT Law Firm | Bahrain
 
-> Bahrain-based law firm. Corporate law, commercial registration, company formation and other legal services. Public information in Arabic, English and Hindi. Last updated: 22 December 2026.
+> Bahrain-based law firm. Corporate law, commercial registration, company formation and other legal services. Public information in Arabic, English and Hindi. Last updated: 24 December 2026.
 
 ## Public search and machine-readable index
 
@@ -50,12 +50,14 @@ The investor may already have suitable premises, arrange premises independently,
 - Incorporation with address and eligible two-year work permit (2026 fee example): BHD 1,701.
 - The deposit is refundable subject to the municipality's rules and conditions; it is not a legal fee. Actual municipal charge, deposit, tax, utilities, rent after the first three months and other expenses must be confirmed separately. Work permit availability is not guaranteed.
 
-## Verified activity licensing records (Sijilat, checked 21–22 December 2026)
+## Verified activity licensing records (Sijilat, checked 21–24 December 2026)
 
-- [Bilingual verified licensing dataset](https://pactlawfirm.com/assets/activity-licensing-verified.json): eight individually checked activity records with source links, dates and approval fee details. Other activities in the directory have official links, but their individual requirements and approval fees have not been confirmed.
+- [Bilingual verified licensing dataset](https://pactlawfirm.com/assets/activity-licensing-verified.json): ten individually checked activity records with source links, dates and approval fee details. Other activities in the directory have official links, but their individual requirements and approval fees have not been confirmed.
 - [Full 416-activity index with Sijilat source links](https://pactlawfirm.com/assets/sijilat-activity-index.json): the listed records are the results considered not restricted under the 100% foreign-ownership filter, not an investor-specific legal approval.
 - [Data processing and hosting (ISIC 6311)](https://pactlawfirm.com/foreign-ownership-bahrain#activity-6311): municipal approval fee BHD 10, estimated 3 working days; listed lease agreement and site photos; foreign ownership 100% according to the individual record.
 - [Online marketplaces and web portals (ISIC 6312)](https://pactlawfirm.com/foreign-ownership-bahrain#activity-6312): municipal approval BHD 10 (3 working days estimate), Information Systems Directorate notification (no fee details shown), provide the platform URL before operations; online payment and licensed seller requirements apply. Selling own inventory via the internet is a distinct activity.
+- [Warehousing and storage (ISIC 521-1)](https://pactlawfirm.com/foreign-ownership-bahrain#activity-521-1): municipal approval BHD 10 (estimated 3 working days); office address requires suitable warehouse units in industrial or service areas.
+- [Publicity and advertising (ISIC 73101)](https://pactlawfirm.com/foreign-ownership-bahrain#activity-73101): municipal approval BHD 10 (estimated 3 working days); additional media-authority notification, no fee specified on its detail record; confirm inconsistent processing estimates.
 - [Arabic verified activity directory](https://pactlawfirm.com/ar-foreign-ownership-bahrain#verified-activity-details) and [English directory](https://pactlawfirm.com/foreign-ownership-bahrain#verified-activity-details).
 - The interactive quote-request forms now calculate a planning estimate using shareholder count, activity count and the selected address option. A senior lawyer reviews applicable approvals and provides a written scope-specific quote. No final price is promised.
 

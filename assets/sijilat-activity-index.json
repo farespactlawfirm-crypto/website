@@ -1242,7 +1242,7 @@
       "sijilatId": "200445",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200445#iframe",
-      "detailReviewed": false
+      "detailReviewed": true
     },
     {
       "code": "521-2",
@@ -2322,7 +2322,7 @@
       "sijilatId": "200091",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200091#iframe",
-      "detailReviewed": false
+      "detailReviewed": true
     },
     {
       "code": "73109",
