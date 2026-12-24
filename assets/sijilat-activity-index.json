@@ -10,7 +10,10 @@
       "sijilatId": "200001",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200001#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إنتاج المحاصيل وإكثار النباتات",
+      "nameArStatus": "descriptive translation",
+      "sector": "agri"
     },
     {
       "code": "014-2",
@@ -18,7 +21,10 @@
       "sijilatId": "200615",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200615#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الإنتاج الحيواني – إنتاج البيض",
+      "nameArStatus": "descriptive translation",
+      "sector": "agri"
     },
     {
       "code": "032",
@@ -26,7 +32,10 @@
       "sijilatId": "200006",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200006#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاستزراع المائي",
+      "nameArStatus": "descriptive translation",
+      "sector": "agri"
     },
     {
       "code": "06",
@@ -34,7 +43,10 @@
       "sijilatId": "200224",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200224#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "استخراج النفط الخام والغاز الطبيعي",
+      "nameArStatus": "descriptive translation",
+      "sector": "agri"
     },
     {
       "code": "0910-2",
@@ -42,7 +54,10 @@
       "sijilatId": "200229",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200229#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الخدمات الفنية لاستخراج النفط والغاز",
+      "nameArStatus": "descriptive translation",
+      "sector": "agri"
     },
     {
       "code": "0990",
@@ -50,7 +65,10 @@
       "sijilatId": "200230",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200230#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات دعم أعمال التعدين والمحاجر الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "agri"
     },
     {
       "code": "101-1",
@@ -58,7 +76,10 @@
       "sijilatId": "200501",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200501#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تجهيز اللحوم وحفظها – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "101-2",
@@ -66,7 +87,10 @@
       "sijilatId": "200231",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200231#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تجهيز اللحوم وحفظها – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "102-1",
@@ -74,7 +98,10 @@
       "sijilatId": "200516",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200516#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تجهيز الأسماك والقشريات والرخويات وحفظها – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "102-2",
@@ -82,7 +109,10 @@
       "sijilatId": "200517",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200517#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تجهيز الأسماك والقشريات والرخويات وحفظها – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "103-1",
@@ -90,7 +120,10 @@
       "sijilatId": "200518",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200518#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تجهيز الفواكه والخضروات وحفظها – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "103-2",
@@ -98,7 +131,10 @@
       "sijilatId": "200519",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200519#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تجهيز الفواكه والخضروات وحفظها – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "104-1",
@@ -106,7 +142,10 @@
       "sijilatId": "200520",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200520#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الزيوت والدهون النباتية والحيوانية والسمكية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "104-2",
@@ -114,7 +153,10 @@
       "sijilatId": "200521",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200521#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الزيوت والدهون النباتية والحيوانية والسمكية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "105-1",
@@ -122,7 +164,10 @@
       "sijilatId": "200522",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200522#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات الألبان – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "105-2",
@@ -130,7 +175,10 @@
       "sijilatId": "200523",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200523#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات الألبان – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "106-1",
@@ -138,7 +186,10 @@
       "sijilatId": "200524",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200524#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات مطاحن الحبوب والنشا ومشتقاته – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "106-2",
@@ -146,7 +197,10 @@
       "sijilatId": "200525",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200525#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات مطاحن الحبوب والنشا ومشتقاته – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "107-1",
@@ -154,7 +208,10 @@
       "sijilatId": "200526",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200526#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات الغذائية الأخرى – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "107-2",
@@ -162,7 +219,10 @@
       "sijilatId": "200527",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200527#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات الغذائية الأخرى – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "1071-1",
@@ -170,7 +230,10 @@
       "sijilatId": "200528",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200528#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات المخابز – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "1071-2",
@@ -178,7 +241,10 @@
       "sijilatId": "200529",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200529#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات المخابز – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "1073-1",
@@ -186,7 +252,10 @@
       "sijilatId": "200530",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200530#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الكاكاو والشوكولاتة والحلويات السكرية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "1073-2",
@@ -194,7 +263,10 @@
       "sijilatId": "200531",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200531#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الكاكاو والشوكولاتة والحلويات السكرية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "108-1",
@@ -202,7 +274,10 @@
       "sijilatId": "200532",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200532#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأعلاف الحيوانية الجاهزة – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "108-2",
@@ -210,7 +285,10 @@
       "sijilatId": "200533",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200533#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأعلاف الحيوانية الجاهزة – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "1104-1",
@@ -218,7 +296,10 @@
       "sijilatId": "200534",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200534#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المشروبات الغازية والمياه المعبأة – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "1104-2",
@@ -226,7 +307,10 @@
       "sijilatId": "200535",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200535#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المشروبات الغازية والمياه المعبأة – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "13-1",
@@ -234,7 +318,10 @@
       "sijilatId": "200536",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200536#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنسوجات – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "13-2",
@@ -242,7 +329,10 @@
       "sijilatId": "200537",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200537#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنسوجات – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "140-1",
@@ -250,7 +340,10 @@
       "sijilatId": "200538",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200538#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الملابس – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "140-2",
@@ -258,7 +351,10 @@
       "sijilatId": "200539",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200539#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الملابس – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "15-1",
@@ -266,7 +362,10 @@
       "sijilatId": "200540",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200540#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الجلود والمنتجات ذات الصلة – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "15-2",
@@ -274,7 +373,10 @@
       "sijilatId": "200541",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200541#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الجلود والمنتجات ذات الصلة – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "160",
@@ -282,7 +384,10 @@
       "sijilatId": "200314",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200314#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأخشاب ومنتجاتها والفلين عدا الأثاث ومنتجات القش والضفائر",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "17-1",
@@ -290,7 +395,10 @@
       "sijilatId": "200542",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200542#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الورق ومنتجاته – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "17-2",
@@ -298,7 +406,10 @@
       "sijilatId": "200543",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200543#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الورق ومنتجاته – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "18119",
@@ -306,7 +417,10 @@
       "sijilatId": "200319",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200319#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات الطباعة والنقش الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "191",
@@ -314,7 +428,10 @@
       "sijilatId": "200321",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200321#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات أفران فحم الكوك",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "192",
@@ -322,7 +439,10 @@
       "sijilatId": "200322",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200322#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات النفطية المكررة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2011",
@@ -330,7 +450,10 @@
       "sijilatId": "200242",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200242#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المواد الكيميائية الأساسية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2012-1",
@@ -338,7 +461,10 @@
       "sijilatId": "200544",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200544#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأسمدة ومركبات النيتروجين – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2012-2",
@@ -346,7 +472,10 @@
       "sijilatId": "200545",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200545#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأسمدة ومركبات النيتروجين – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2013-1",
@@ -354,7 +483,10 @@
       "sijilatId": "200546",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200546#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة البلاستيك والمطاط الاصطناعي في أشكالهما الأولية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2013-2",
@@ -362,7 +494,10 @@
       "sijilatId": "200547",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200547#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة البلاستيك والمطاط الاصطناعي في أشكالهما الأولية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2021",
@@ -370,7 +505,10 @@
       "sijilatId": "200245",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200245#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المبيدات والمنتجات الكيميائية الزراعية الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2022-1",
@@ -378,7 +516,10 @@
       "sijilatId": "200548",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200548#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الدهانات والورنيش والطلاءات وأحبار الطباعة والمعاجين – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2022-2",
@@ -386,7 +527,10 @@
       "sijilatId": "200549",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200549#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الدهانات والورنيش والطلاءات وأحبار الطباعة والمعاجين – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2023-1",
@@ -394,7 +538,10 @@
       "sijilatId": "200550",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200550#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الصابون والمنظفات ومستحضرات التنظيف والتلميع والعطور ومستحضرات التجميل – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2023-2",
@@ -402,7 +549,10 @@
       "sijilatId": "200551",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200551#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الصابون والمنظفات ومستحضرات التنظيف والتلميع والعطور ومستحضرات التجميل – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2029-1",
@@ -410,7 +560,10 @@
       "sijilatId": "200552",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200552#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات الكيميائية الأخرى – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2029-2",
@@ -418,7 +571,10 @@
       "sijilatId": "200553",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200553#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات الكيميائية الأخرى – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "203",
@@ -426,7 +582,10 @@
       "sijilatId": "200249",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200249#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الألياف الاصطناعية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "21-1",
@@ -434,7 +593,10 @@
       "sijilatId": "200554",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200554#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات الصيدلانية الأساسية والمستحضرات الدوائية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "21-2",
@@ -442,7 +604,10 @@
       "sijilatId": "200555",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200555#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات الصيدلانية الأساسية والمستحضرات الدوائية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "221-1",
@@ -450,7 +615,10 @@
       "sijilatId": "200556",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200556#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات المطاط – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "221-2",
@@ -458,7 +626,10 @@
       "sijilatId": "200557",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200557#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات المطاط – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "222-1",
@@ -466,7 +637,10 @@
       "sijilatId": "200558",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200558#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات البلاستيكية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "222-2",
@@ -474,7 +648,10 @@
       "sijilatId": "200559",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200559#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات البلاستيكية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "231-1",
@@ -482,7 +659,10 @@
       "sijilatId": "200560",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200560#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الزجاج والألياف الزجاجية ومنتجاتهما – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "231-2",
@@ -490,7 +670,10 @@
       "sijilatId": "200561",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200561#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الزجاج والألياف الزجاجية ومنتجاتهما – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "239-1",
@@ -498,7 +681,10 @@
       "sijilatId": "200562",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200562#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات المعدنية اللافلزية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "239-2",
@@ -506,7 +692,10 @@
       "sijilatId": "200563",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200563#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات المعدنية اللافلزية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "241",
@@ -514,7 +703,10 @@
       "sijilatId": "200256",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200256#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الحديد والصلب الأساسيين",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "242-1",
@@ -522,7 +714,10 @@
       "sijilatId": "200564",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200564#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المعادن الثمينة والمعادن غير الحديدية الأساسية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "242-2",
@@ -530,7 +725,10 @@
       "sijilatId": "200565",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200565#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المعادن الثمينة والمعادن غير الحديدية الأساسية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "243-1",
@@ -538,7 +736,10 @@
       "sijilatId": "200566",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200566#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "سبك المعادن – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "243-2",
@@ -546,7 +747,10 @@
       "sijilatId": "200567",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200567#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "سبك المعادن – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2511-1",
@@ -554,7 +758,10 @@
       "sijilatId": "200568",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200568#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات المعدنية الإنشائية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2511-2",
@@ -562,7 +769,10 @@
       "sijilatId": "200569",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200569#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المنتجات المعدنية الإنشائية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2512-1",
@@ -570,7 +780,10 @@
       "sijilatId": "200570",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200570#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الصهاريج والخزانات والحاويات المعدنية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2512-2",
@@ -578,7 +791,10 @@
       "sijilatId": "200571",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200571#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الصهاريج والخزانات والحاويات المعدنية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2513",
@@ -586,7 +802,10 @@
       "sijilatId": "200261",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200261#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة مولدات البخار عدا غلايات المياه للتدفئة المركزية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2591-1",
@@ -594,7 +813,10 @@
       "sijilatId": "200572",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200572#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "طرق المعادن وكبسها وختمها وتشكيلها بالدرفلة وتعدين المساحيق – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2591-2",
@@ -602,7 +824,10 @@
       "sijilatId": "200573",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200573#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "طرق المعادن وكبسها وختمها وتشكيلها بالدرفلة وتعدين المساحيق – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2592-1",
@@ -610,7 +835,10 @@
       "sijilatId": "200574",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200574#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "معالجة المعادن وطلاؤها وتشغيلها آلياً – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2592-2",
@@ -618,7 +846,10 @@
       "sijilatId": "200575",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200575#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "معالجة المعادن وطلاؤها وتشغيلها آلياً – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2599-1",
@@ -626,7 +857,10 @@
       "sijilatId": "200576",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200576#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المصنوعات المعدنية الأخرى – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2599-2",
@@ -634,7 +868,10 @@
       "sijilatId": "200577",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200577#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المصنوعات المعدنية الأخرى – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "26-1",
@@ -642,7 +879,10 @@
       "sijilatId": "200578",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200578#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الحواسيب والمنتجات الإلكترونية والبصرية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "26-2",
@@ -650,7 +890,10 @@
       "sijilatId": "200579",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200579#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الحواسيب والمنتجات الإلكترونية والبصرية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "271",
@@ -658,7 +901,10 @@
       "sijilatId": "200267",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200267#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المحركات والمولدات والمحولات الكهربائية وأجهزة توزيع الكهرباء والتحكم بها",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "272",
@@ -666,7 +912,10 @@
       "sijilatId": "200268",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200268#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة البطاريات والمراكم",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "273",
@@ -674,7 +923,10 @@
       "sijilatId": "200269",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200269#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأسلاك وأجهزة التمديدات الكهربائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "2733",
@@ -682,7 +934,10 @@
       "sijilatId": "200270",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200270#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة أجهزة التمديدات الكهربائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "274",
@@ -690,7 +945,10 @@
       "sijilatId": "200271",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200271#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة معدات الإضاءة الكهربائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "275",
@@ -698,7 +956,10 @@
       "sijilatId": "200272",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200272#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأجهزة المنزلية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "279",
@@ -706,7 +967,10 @@
       "sijilatId": "200273",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200273#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المعدات الكهربائية الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "28",
@@ -714,7 +978,10 @@
       "sijilatId": "200274",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200274#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الآلات والمعدات",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "291",
@@ -722,7 +989,10 @@
       "sijilatId": "200275",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200275#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المركبات الآلية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "292",
@@ -730,7 +1000,10 @@
       "sijilatId": "200276",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200276#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة هياكل المركبات والمقطورات وشبه المقطورات",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "293",
@@ -738,7 +1011,10 @@
       "sijilatId": "200277",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200277#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة أجزاء المركبات وملحقاتها",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "293093",
@@ -746,7 +1022,10 @@
       "sijilatId": "200278",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200278#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تنجيد السيارات",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "30111",
@@ -754,7 +1033,10 @@
       "sijilatId": "200280",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200280#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "بناء السفن وإصلاحها",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "30112",
@@ -762,7 +1044,10 @@
       "sijilatId": "200281",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200281#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إنشاء المنشآت العائمة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "3012",
@@ -770,7 +1055,10 @@
       "sijilatId": "200282",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200282#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "بناء القوارب الترفيهية والرياضية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "302",
@@ -778,7 +1066,10 @@
       "sijilatId": "200283",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200283#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة قاطرات السكك الحديدية وعرباتها",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "303",
@@ -786,7 +1077,10 @@
       "sijilatId": "200284",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200284#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الطائرات والمركبات الفضائية والآلات ذات الصلة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "3091",
@@ -794,7 +1088,10 @@
       "sijilatId": "200285",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200285#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الدراجات النارية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "3092",
@@ -802,7 +1099,10 @@
       "sijilatId": "200286",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200286#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الدراجات الهوائية وكراسي ذوي الإعاقة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "3099",
@@ -810,7 +1110,10 @@
       "sijilatId": "200287",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200287#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة معدات النقل الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "310-1",
@@ -818,7 +1121,10 @@
       "sijilatId": "200580",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200580#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأثاث – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "310-2",
@@ -826,7 +1132,10 @@
       "sijilatId": "200581",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200581#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأثاث – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "321-1",
@@ -834,7 +1143,10 @@
       "sijilatId": "200582",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200582#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المجوهرات والحلي والمنتجات ذات الصلة – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "321-2",
@@ -842,7 +1154,10 @@
       "sijilatId": "200583",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200583#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة المجوهرات والحلي والمنتجات ذات الصلة – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "322-1",
@@ -850,7 +1165,10 @@
       "sijilatId": "200584",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200584#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الآلات الموسيقية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "322-2",
@@ -858,7 +1176,10 @@
       "sijilatId": "200585",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200585#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الآلات الموسيقية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "323",
@@ -866,7 +1187,10 @@
       "sijilatId": "200292",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200292#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأدوات الرياضية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "324-1",
@@ -874,7 +1198,10 @@
       "sijilatId": "200586",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200586#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الألعاب والدمى – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "324-2",
@@ -882,7 +1209,10 @@
       "sijilatId": "200587",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200587#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الألعاب والدمى – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "32405-1",
@@ -890,7 +1220,10 @@
       "sijilatId": "200588",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200588#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة النماذج المصغرة والنماذج الترفيهية المماثلة – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "32405-2",
@@ -898,7 +1231,10 @@
       "sijilatId": "200589",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200589#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة النماذج المصغرة والنماذج الترفيهية المماثلة – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "325-1",
@@ -906,7 +1242,10 @@
       "sijilatId": "200590",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200590#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأدوات والمستلزمات الطبية ومستلزمات طب الأسنان – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "325-2",
@@ -914,7 +1253,10 @@
       "sijilatId": "200591",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200591#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة الأدوات والمستلزمات الطبية ومستلزمات طب الأسنان – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "32901-1",
@@ -922,7 +1264,10 @@
       "sijilatId": "200592",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200592#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة أدوات القرطاسية والفنون والأشغال اليدوية – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "32901-2",
@@ -930,7 +1275,10 @@
       "sijilatId": "200593",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200593#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة أدوات القرطاسية والفنون والأشغال اليدوية – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "32906",
@@ -938,7 +1286,10 @@
       "sijilatId": "200297",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200297#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة معدات الوقاية والسلامة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "32907-1",
@@ -946,7 +1297,10 @@
       "sijilatId": "200594",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200594#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات متنوعة – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "32907-2",
@@ -954,7 +1308,10 @@
       "sijilatId": "200595",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200595#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صناعة منتجات متنوعة – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "3311",
@@ -962,7 +1319,10 @@
       "sijilatId": "200299",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200299#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح المصنوعات المعدنية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "3312",
@@ -970,7 +1330,10 @@
       "sijilatId": "200300",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200300#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح الآلات والمعدات",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "3313",
@@ -978,7 +1341,10 @@
       "sijilatId": "200301",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200301#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح المعدات الإلكترونية والكهربائية والبصرية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "331501-1",
@@ -986,7 +1352,10 @@
       "sijilatId": "200302",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200302#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح السفن وصيانتها الدورية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "331501-2",
@@ -994,7 +1363,10 @@
       "sijilatId": "200303",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200303#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح السفن وصيانتها الدورية – خدمات الغوص المرتبطة بالأنشطة البحرية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "331504-1",
@@ -1002,7 +1374,10 @@
       "sijilatId": "200305",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200305#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح وصيانة الطائرات ومحركاتها – الصيانة التشغيلية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "331504-2",
@@ -1010,7 +1385,10 @@
       "sijilatId": "200306",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200306#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح وصيانة الطائرات ومحركاتها – الصيانة الثقيلة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "331504-3",
@@ -1018,7 +1396,10 @@
       "sijilatId": "200307",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200307#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح وصيانة الطائرات ومحركاتها – غسل الطائرات",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "3319",
@@ -1026,7 +1407,10 @@
       "sijilatId": "200308",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200308#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح وصيانة المعدات الصناعية الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "332",
@@ -1034,7 +1418,10 @@
       "sijilatId": "200309",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200309#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تركيب الآلات والمعدات الصناعية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "12001",
@@ -1042,7 +1429,10 @@
       "sijilatId": "200652",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200652#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تصنيع وتعبئة تبغ السجائر",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "12002",
@@ -1050,7 +1440,10 @@
       "sijilatId": "200653",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200653#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تصنيع وتعبئة تبغ المعسل",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "351001",
@@ -1058,7 +1451,10 @@
       "sijilatId": "200655",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200655#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "توليد الطاقة الكهربائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "351002",
@@ -1066,7 +1462,10 @@
       "sijilatId": "200656",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200656#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "نقل وتوزيع الطاقة الكهربائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "383-1",
@@ -1074,7 +1473,10 @@
       "sijilatId": "200596",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200596#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "استرداد المواد – ورشة",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "383-2",
@@ -1082,7 +1484,10 @@
       "sijilatId": "200597",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200597#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "استرداد المواد – مصنع",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "383-3",
@@ -1090,7 +1495,10 @@
       "sijilatId": "200648",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200648#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "استرداد المواد – استصلاح غازات التبريد",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "383009",
@@ -1098,7 +1506,10 @@
       "sijilatId": "200332",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200332#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "معالجة المخلفات النفطية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "39-2",
@@ -1106,7 +1517,10 @@
       "sijilatId": "200619",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200619#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "المعالجة وإدارة النفايات – تنظيف الانسكابات النفطية",
+      "nameArStatus": "descriptive translation",
+      "sector": "industry"
     },
     {
       "code": "4772-1",
@@ -1114,7 +1528,10 @@
       "sijilatId": "200404",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200404#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "بيع المنتجات الصيدلانية والطبية – صيدلية مستوردة",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "4772-2",
@@ -1122,7 +1539,10 @@
       "sijilatId": "200405",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200405#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "بيع المنتجات الصيدلانية والطبية – صيدلية غير مستوردة",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "4772-3",
@@ -1130,7 +1550,10 @@
       "sijilatId": "200406",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200406#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "صيدلية مستشفى",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "4772-4",
@@ -1138,7 +1561,10 @@
       "sijilatId": "200407",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200407#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "بيع الأدوية البسيطة",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "4772-6",
@@ -1146,7 +1572,10 @@
       "sijilatId": "200634",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200634#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكتب علمي أو مركز خدمات صيدلانية",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "47736-3",
@@ -1154,7 +1583,10 @@
       "sijilatId": "200685",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200685#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "بيع الأعمال الفنية في المعارض الفنية",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "479991",
@@ -1162,7 +1594,10 @@
       "sijilatId": "200398",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200398#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات البيع على متن الطائرات",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5011",
@@ -1170,7 +1605,10 @@
       "sijilatId": "200434",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200434#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "النقل البحري والساحلي للركاب",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5012-1",
@@ -1178,7 +1616,10 @@
       "sijilatId": "200435",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200435#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "النقل البحري والساحلي للبضائع – إدارة السفن وتشغيلها",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5012-2",
@@ -1186,7 +1627,10 @@
       "sijilatId": "200436",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200436#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "النقل البحري والساحلي للبضائع – خدمات الموانئ والملاحة واللوجستيات في الموانئ والأرصفة الخاصة",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5110-2",
@@ -1194,7 +1638,10 @@
       "sijilatId": "200439",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200439#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "النقل الجوي للركاب – رحلات غير مجدولة",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5110-3",
@@ -1202,7 +1649,10 @@
       "sijilatId": "200440",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200440#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "النقل الجوي للركاب – مشغلو الطيران الخاص التنفيذي",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5110-4",
@@ -1210,7 +1660,10 @@
       "sijilatId": "200441",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200441#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "النقل الجوي للركاب – شركات الطيران منخفض التكلفة",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5110-5",
@@ -1218,7 +1671,10 @@
       "sijilatId": "200442",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200442#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "النقل الجوي للركاب – التاكسي الجوي",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5120-1",
@@ -1226,7 +1682,10 @@
       "sijilatId": "200443",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200443#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الشحن الجوي للبضائع – شركات الشحن المجدول",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5120-2",
@@ -1234,7 +1693,10 @@
       "sijilatId": "200444",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200444#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الشحن الجوي للبضائع – مشغلو الشحن غير المجدول",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "521-1",
@@ -1242,7 +1704,10 @@
       "sijilatId": "200445",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200445#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "المستودعات والتخزين",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "521-2",
@@ -1250,7 +1715,10 @@
       "sijilatId": "200446",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200446#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تخزين المواد الغذائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "521-3",
@@ -1258,7 +1726,10 @@
       "sijilatId": "200447",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200447#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تخزين المنتجات الصيدلانية والمستودعات الخاصة بها",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "521-4",
@@ -1266,7 +1737,10 @@
       "sijilatId": "200644",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200644#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تخزين الأجهزة الطبية والمستودعات الخاصة بها",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "52210",
@@ -1274,7 +1748,10 @@
       "sijilatId": "200448",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200448#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التطبيقات الذكية لأنشطة النقل العام",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "52220-1",
@@ -1282,7 +1759,10 @@
       "sijilatId": "200452",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200452#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إدارة وتشغيل الموانئ والأرصفة الخاصة",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "52220-3",
@@ -1290,7 +1770,10 @@
       "sijilatId": "200454",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200454#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات النقل المائي – قطر السفن",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "52220-6",
@@ -1298,7 +1781,10 @@
       "sijilatId": "200614",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200614#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات النقل المائي – الإرشاد البحري",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "522209",
@@ -1306,7 +1792,10 @@
       "sijilatId": "200457",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200457#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تشغيل مواقف القوارب واليخوت",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5223-7",
@@ -1314,7 +1803,10 @@
       "sijilatId": "200464",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200464#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات الاتصالات الجوية والأرضية للطائرات",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5224-1",
@@ -1322,7 +1814,10 @@
       "sijilatId": "200466",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200466#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مناولة البضائع",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5224-2",
@@ -1330,7 +1825,10 @@
       "sijilatId": "200467",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200467#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مناولة البضائع – تحميل وتفريغ السفن",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5229091",
@@ -1338,7 +1836,10 @@
       "sijilatId": "200472",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200472#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إعادة تصدير البضائع والخدمات اللوجستية",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5229092",
@@ -1346,7 +1847,10 @@
       "sijilatId": "200473",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200473#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "نقل وتخزين النقد والأشياء الثمينة",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "532-1",
@@ -1354,7 +1858,10 @@
       "sijilatId": "200475",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200475#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات البريد السريع المحلي والطرود حتى 30 كجم",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "532-2",
@@ -1362,7 +1869,10 @@
       "sijilatId": "200476",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200476#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركات البريد السريع الدولي والطرود حتى 30 كجم",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "551-1",
@@ -1370,7 +1880,10 @@
       "sijilatId": "200478",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200478#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الإقامة قصيرة الأجل",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "551-2",
@@ -1378,7 +1891,10 @@
       "sijilatId": "200479",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200479#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الإقامة قصيرة الأجل – فندق سياحي عائم",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "559",
@@ -1386,7 +1902,10 @@
       "sijilatId": "200480",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200480#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنواع الإقامة الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "7990",
@@ -1394,7 +1913,10 @@
       "sijilatId": "200499",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200499#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تنظيم وتجميع الرحلات السياحية",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5610-3",
@@ -1402,7 +1924,10 @@
       "sijilatId": "200483",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200483#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مطاعم للخدمات السياحية",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5610-4",
@@ -1410,7 +1935,10 @@
       "sijilatId": "200484",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200484#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مطعم سياحي عائم",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5621-2",
@@ -1418,7 +1946,10 @@
       "sijilatId": "200486",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200486#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات تموين الطائرات",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "5621-3",
@@ -1426,7 +1957,10 @@
       "sijilatId": "200487",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200487#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وكيل تموين السفن",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "582",
@@ -1434,7 +1968,10 @@
       "sijilatId": "200008",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200008#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "نشر البرمجيات",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "591",
@@ -1442,7 +1979,10 @@
       "sijilatId": "200009",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200009#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة الأفلام والفيديو والبرامج التلفزيونية",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "5914",
@@ -1450,7 +1990,10 @@
       "sijilatId": "200010",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200010#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة عرض الأفلام السينمائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "592",
@@ -1458,7 +2001,10 @@
       "sijilatId": "200011",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200011#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التسجيل الصوتي والنشر الموسيقي",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "601",
@@ -1466,7 +2012,10 @@
       "sijilatId": "200012",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200012#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "البث الإذاعي",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "602",
@@ -1474,7 +2023,10 @@
       "sijilatId": "200013",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200013#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إعداد البرامج والبث التلفزيوني",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-1",
@@ -1482,7 +2034,10 @@
       "sijilatId": "200014",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200014#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فردي لتبادل الإنترنت",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-2",
@@ -1490,7 +2045,10 @@
       "sijilatId": "200018",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200018#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فئوي لخدمات الإنترنت",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-3",
@@ -1498,7 +2056,10 @@
       "sijilatId": "200019",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200019#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فردي لمرافق الاتصالات الدولية",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-4",
@@ -1506,7 +2067,10 @@
       "sijilatId": "200020",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200020#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فردي لخدمات الاتصالات الدولية",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-5",
@@ -1514,7 +2078,10 @@
       "sijilatId": "200021",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200021#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فردي لخدمات الاتصالات المتنقلة",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-6",
@@ -1522,7 +2089,10 @@
       "sijilatId": "200022",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200022#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فئوي لخدمات القيمة المضافة",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-7",
@@ -1530,7 +2100,10 @@
       "sijilatId": "200023",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200023#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فردي للخدمات الثابتة المحلية",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-10",
@@ -1538,7 +2111,10 @@
       "sijilatId": "200015",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200015#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فردي لخدمات الراديو المتنقل للنفاذ العام",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-11",
@@ -1546,7 +2122,10 @@
       "sijilatId": "200016",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200016#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فردي لخدمات المحطات الأرضية",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-12",
@@ -1554,7 +2133,10 @@
       "sijilatId": "200017",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200017#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاتصالات – ترخيص فردي للخدمات اللاسلكية الوطنية",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "61-13",
@@ -1562,7 +2144,10 @@
       "sijilatId": "200625",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200625#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "ترخيص شبكة البنية التحتية للاتصالات الثابتة",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "6201",
@@ -1570,7 +2155,10 @@
       "sijilatId": "200027",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200027#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "برمجة الحاسوب وتطوير البرمجيات",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "6202",
@@ -1578,7 +2166,10 @@
       "sijilatId": "200028",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200028#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "استشارات الحاسوب وإدارة مرافقه",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "6209",
@@ -1586,7 +2177,10 @@
       "sijilatId": "200029",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200029#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "خدمات تقنية المعلومات والحاسوب الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "6311",
@@ -1594,7 +2188,10 @@
       "sijilatId": "200030",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200030#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "معالجة البيانات والاستضافة",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "6312",
@@ -1602,7 +2199,10 @@
       "sijilatId": "200031",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200031#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "تشغيل الأسواق والمنصات والمواقع الإلكترونية",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "6399",
@@ -1610,7 +2210,10 @@
       "sijilatId": "200033",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200033#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات المعلومات الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "6203",
@@ -1618,7 +2221,10 @@
       "sijilatId": "200704",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200704#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "استشارات مراقبة البيانات وحمايتها",
+      "nameArStatus": "descriptive translation",
+      "sector": "tech"
     },
     {
       "code": "64191-1",
@@ -1626,7 +2232,10 @@
       "sijilatId": "200034",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200034#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مصارف التجزئة التقليدية – مؤسسة محلياً",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64191-2",
@@ -1634,7 +2243,10 @@
       "sijilatId": "200035",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200035#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مصارف التجزئة التقليدية – فرع أجنبي",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64191-3",
@@ -1642,7 +2254,10 @@
       "sijilatId": "200036",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200036#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مصارف الجملة التقليدية – مؤسسة محلياً",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64191-4",
@@ -1650,7 +2265,10 @@
       "sijilatId": "200037",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200037#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مصارف الجملة التقليدية – فرع أجنبي",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64191-5",
@@ -1658,7 +2276,10 @@
       "sijilatId": "200038",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200038#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مصارف التجزئة الإسلامية – مؤسسة محلياً",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64191-6",
@@ -1666,7 +2287,10 @@
       "sijilatId": "200039",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200039#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مصارف التجزئة الإسلامية – أجنبية",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64191-7",
@@ -1674,7 +2298,10 @@
       "sijilatId": "200040",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200040#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مصارف الجملة الإسلامية – مؤسسة محلياً",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64191-8",
@@ -1682,7 +2309,10 @@
       "sijilatId": "200041",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200041#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مصارف الجملة الإسلامية – أجنبية",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64193",
@@ -1690,7 +2320,10 @@
       "sijilatId": "200042",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200042#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركات الصرافة",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "64991",
@@ -1698,7 +2331,10 @@
       "sijilatId": "200498",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200498#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شراء وبيع الأسهم والأوراق المالية لحساب الشركة الخاص فقط",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "642",
@@ -1706,7 +2342,10 @@
       "sijilatId": "200043",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200043#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة الشركات القابضة",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "643-1",
@@ -1714,7 +2353,10 @@
       "sijilatId": "200504",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200504#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركة ذات غرض خاص (SPV)",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "643-2",
@@ -1722,7 +2364,10 @@
       "sijilatId": "200505",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200505#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الشركات التابعة لمقدمي خدمات الأمانة (Trust)",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "643-3",
@@ -1730,7 +2375,10 @@
       "sijilatId": "200508",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200508#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركة صندوق استثماري",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "643-4",
@@ -1738,7 +2386,10 @@
       "sijilatId": "200509",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200509#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مجمعات ونقابات التأمين",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "643-5",
@@ -1746,7 +2397,10 @@
       "sijilatId": "200623",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200623#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الشريك العام في شركات الاستثمار المحدودة",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "643-6",
@@ -1754,7 +2408,10 @@
       "sijilatId": "200631",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200631#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التوريق",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "643-7",
@@ -1762,7 +2419,10 @@
       "sijilatId": "200632",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200632#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مؤسسة استثمار جماعي",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "643-8",
@@ -1770,7 +2430,10 @@
       "sijilatId": "200633",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200633#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مؤسسة استثمار خاص",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6492-1",
@@ -1778,7 +2441,10 @@
       "sijilatId": "200045",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200045#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركات التمويل",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6492-2",
@@ -1786,7 +2452,10 @@
       "sijilatId": "200046",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200046#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مؤسسات التمويل متناهي الصغر",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6500-1",
@@ -1794,7 +2463,10 @@
       "sijilatId": "200513",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200513#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركات التأمين وإعادة التأمين – مؤسسة محلياً",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6500-2",
@@ -1802,7 +2474,10 @@
       "sijilatId": "200514",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200514#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركات التأمين وإعادة التأمين – فرع",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6500-3",
@@ -1810,7 +2485,10 @@
       "sijilatId": "200515",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200515#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركات التأمين الذاتي",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6611-1",
@@ -1818,7 +2496,10 @@
       "sijilatId": "200048",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200048#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "البورصات المرخصة",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6611-2",
@@ -1826,7 +2507,10 @@
       "sijilatId": "200049",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200049#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنظمة المقاصة والتسوية والإيداع المركزي المرخصة",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6612-1",
@@ -1834,7 +2518,10 @@
       "sijilatId": "200050",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200050#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وسيط الأوراق المالية منخفض العمولة المرخص",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6612-2",
@@ -1842,7 +2529,10 @@
       "sijilatId": "200051",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200051#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وسيط أوراق مالية مرخص",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6612-3",
@@ -1850,7 +2540,10 @@
       "sijilatId": "200052",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200052#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وسيط وتاجر أوراق مالية مرخص",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6612-4",
@@ -1858,7 +2551,10 @@
       "sijilatId": "200053",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200053#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "عضو مقاصة أوراق مالية مرخص",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "661202-1",
@@ -1866,7 +2562,10 @@
       "sijilatId": "200054",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200054#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الوساطة في عقود السلع",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "661202-2",
@@ -1874,7 +2573,10 @@
       "sijilatId": "200055",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200055#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الوساطة الدولية في النفط والغاز",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-1",
@@ -1882,7 +2584,10 @@
       "sijilatId": "200056",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200056#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركة أعمال استثمارية – الفئة الثالثة",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-2",
@@ -1890,7 +2595,10 @@
       "sijilatId": "200057",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200057#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكتب تمثيل لشركات أجنبية تقدم أنشطة خاضعة للتنظيم",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-3",
@@ -1898,7 +2606,10 @@
       "sijilatId": "200058",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200058#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدمو الخدمات المساندة – مديرو الخدمات من الأطراف الثالثة (TPA)",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-4",
@@ -1906,7 +2617,10 @@
       "sijilatId": "200059",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200059#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مدير الصناديق من الناحية الإدارية",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-5",
@@ -1914,7 +2628,10 @@
       "sijilatId": "200060",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200060#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "ترخيص مسجل السجلات",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-6",
@@ -1922,7 +2639,10 @@
       "sijilatId": "200489",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200489#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدمو الخدمات المساندة – معالجة معاملات البطاقات",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-7",
@@ -1930,7 +2650,10 @@
       "sijilatId": "200490",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200490#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدمو الخدمات المساندة – مكتب المعلومات الائتمانية",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-8",
@@ -1938,7 +2661,10 @@
       "sijilatId": "200491",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200491#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مزود خدمات الدفع",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-9",
@@ -1946,7 +2672,10 @@
       "sijilatId": "200492",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200492#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدمو الخدمات المساندة – الاستشارات والمراجعة الشرعية",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-10",
@@ -1954,7 +2683,10 @@
       "sijilatId": "200493",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200493#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدمو الخدمات المساندة – أخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-12",
@@ -1962,7 +2694,10 @@
       "sijilatId": "200613",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200613#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مشغل منصة التمويل الجماعي",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-13",
@@ -1970,7 +2705,10 @@
       "sijilatId": "200627",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200627#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدم خدمات معلومات الحساب (AISP)",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-14",
@@ -1978,7 +2716,10 @@
       "sijilatId": "200628",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200628#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدم خدمات بدء الدفع (PISP)",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-15",
@@ -1986,7 +2727,10 @@
       "sijilatId": "200629",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200629#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدم خدمات الأمانة (Trust) – الفئة أ",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-16",
@@ -1994,7 +2738,10 @@
       "sijilatId": "200630",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200630#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدم خدمات الأمانة (Trust) – الفئة ب",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-17",
@@ -2002,7 +2749,10 @@
       "sijilatId": "200639",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200639#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات الأصول المشفرة - الفئة 1",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-18",
@@ -2010,7 +2760,10 @@
       "sijilatId": "200640",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200640#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات الأصول المشفرة - الفئة 2",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-19",
@@ -2018,7 +2771,10 @@
       "sijilatId": "200641",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200641#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات الأصول المشفرة - الفئة 3",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-20",
@@ -2026,7 +2782,10 @@
       "sijilatId": "200642",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200642#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات الأصول المشفرة - الفئة 4",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-21",
@@ -2034,7 +2793,10 @@
       "sijilatId": "200705",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200705#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات المكاتب العائلية",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-22",
@@ -2042,7 +2804,10 @@
       "sijilatId": "200706",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200706#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مقدم خدمات الأمانة (Trust) – الفئة ج",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6619-23",
@@ -2050,7 +2815,10 @@
       "sijilatId": "200707",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200707#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصدار وعرض العملات المستقرة",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6621",
@@ -2058,7 +2826,10 @@
       "sijilatId": "200061",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200061#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تقييم المخاطر والأضرار وتسوية الخسائر",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6622",
@@ -2066,7 +2837,10 @@
       "sijilatId": "200062",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200062#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وسطاء التأمين",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6629-1",
@@ -2074,7 +2848,10 @@
       "sijilatId": "200063",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200063#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشارو التأمين",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6629-2",
@@ -2082,7 +2859,10 @@
       "sijilatId": "200064",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200064#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مديرو أعمال التأمين",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "6629-3",
@@ -2090,7 +2870,10 @@
       "sijilatId": "200065",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200065#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الخبراء الاكتواريون",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "663-1",
@@ -2098,7 +2881,10 @@
       "sijilatId": "200066",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200066#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركة أعمال استثمارية – الفئة الأولى",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "663-2",
@@ -2106,7 +2892,10 @@
       "sijilatId": "200067",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200067#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركة أعمال استثمارية – الفئة الثانية",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "663-3",
@@ -2114,7 +2903,10 @@
       "sijilatId": "200654",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200654#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركة أعمال استثمارية – الفئة الرابعة",
+      "nameArStatus": "descriptive translation",
+      "sector": "finance"
     },
     {
       "code": "681",
@@ -2122,7 +2914,10 @@
       "sijilatId": "200068",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200068#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الأنشطة العقارية للعقار المملوك أو المستأجر",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "682-1",
@@ -2130,7 +2925,10 @@
       "sijilatId": "200069",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200069#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إدارة العقارات",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "682-2",
@@ -2138,7 +2936,10 @@
       "sijilatId": "200503",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200503#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الوساطة العقارية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "691-2",
@@ -2146,7 +2947,10 @@
       "sijilatId": "200071",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200071#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكاتب الاستشارات القانونية الأجنبية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "692-1",
@@ -2154,7 +2958,10 @@
       "sijilatId": "200072",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200072#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكاتب تدقيق الحسابات",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "692-4",
@@ -2162,7 +2969,10 @@
       "sijilatId": "200686",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200686#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاستشارات الضريبية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "701-1",
@@ -2170,7 +2980,10 @@
       "sijilatId": "200075",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200075#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "المقار الرئيسية أو المكاتب الإدارية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "701-2",
@@ -2178,7 +2991,10 @@
       "sijilatId": "200076",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200076#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "المقار الرئيسية أو المكاتب الإدارية – إدارة الضيافة",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "701-3",
@@ -2186,7 +3002,10 @@
       "sijilatId": "200077",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200077#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "المقار الرئيسية أو المكاتب الإدارية – حفر النفط والغاز خارج البحرين",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "701-4",
@@ -2194,7 +3013,10 @@
       "sijilatId": "200598",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200598#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "المقار الرئيسية أو المكاتب الإدارية – المقاولات البحرية والهندسة والتوريد والإنشاء (EPC)",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "702",
@@ -2202,7 +3024,10 @@
       "sijilatId": "200078",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200078#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "الاستشارات الإدارية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "70209",
@@ -2210,7 +3035,10 @@
       "sijilatId": "200079",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200079#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "العلاقات العامة",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "711-1",
@@ -2218,7 +3046,10 @@
       "sijilatId": "200080",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200080#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "المكاتب الهندسية – الفئات أ وب وج",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "711-2",
@@ -2226,7 +3057,10 @@
       "sijilatId": "200081",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200081#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "شركات لديها أقسام هندسية خاصة بها – الفئتان د وهـ",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "711-3",
@@ -2234,7 +3068,10 @@
       "sijilatId": "200082",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200082#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكتب إبداء الرأي الهندسي – الفئة K",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "711-4",
@@ -2242,7 +3079,10 @@
       "sijilatId": "200083",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200083#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "المختبرات والفحوص الهندسية – الفئة F",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "711-5",
@@ -2250,7 +3090,10 @@
       "sijilatId": "200643",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200643#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "هندسة الطاقة المتجددة",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "711-6",
@@ -2258,7 +3101,10 @@
       "sijilatId": "200667",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200667#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات كفاءة الطاقة",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "71202-1",
@@ -2266,7 +3112,10 @@
       "sijilatId": "200084",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200084#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "استشارات معايير الأيزو",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "71202-2",
@@ -2274,7 +3123,10 @@
       "sijilatId": "200645",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200645#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "منح شهادات معايير الأيزو",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "71205",
@@ -2282,7 +3134,10 @@
       "sijilatId": "200085",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200085#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "اختبار أداء الآلات والمحركات والحواسيب والمعدات الإلكترونية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "71206-1",
@@ -2290,7 +3145,10 @@
       "sijilatId": "200086",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200086#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "اختبار أداء السيارات",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "71209-1",
@@ -2298,7 +3156,10 @@
       "sijilatId": "200087",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200087#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الفحوص والتحاليل الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "721",
@@ -2306,7 +3167,10 @@
       "sijilatId": "200089",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200089#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "البحث والتطوير التجريبي في العلوم الطبيعية والهندسة",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "722",
@@ -2314,7 +3178,10 @@
       "sijilatId": "200090",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200090#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "البحث والتطوير التجريبي في العلوم الاجتماعية والإنسانية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "73101",
@@ -2322,7 +3189,10 @@
       "sijilatId": "200091",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200091#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "الدعاية والإعلان",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "73109",
@@ -2330,7 +3200,10 @@
       "sijilatId": "200093",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200093#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة التسويق والترويج الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "741010",
@@ -2338,7 +3211,10 @@
       "sijilatId": "200095",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200095#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تصميم الأزياء",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "741011",
@@ -2346,7 +3222,10 @@
       "sijilatId": "200096",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200096#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تصميم المجوهرات",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "74102",
@@ -2354,7 +3233,10 @@
       "sijilatId": "200097",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200097#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الديكور الداخلي",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "74103",
@@ -2362,7 +3244,10 @@
       "sijilatId": "200098",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200098#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التصميم الجرافيكي",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "74109",
@@ -2370,7 +3255,10 @@
       "sijilatId": "200099",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200099#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التصميم المتخصص الآخر",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "823-1",
@@ -2378,7 +3266,10 @@
       "sijilatId": "200103",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200103#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تنظيم المؤتمرات والفعاليات والمعارض",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8292-1",
@@ -2386,7 +3277,10 @@
       "sijilatId": "200104",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200104#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة التغليف والتعبئة",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "932902-1",
@@ -2394,7 +3288,10 @@
       "sijilatId": "200100",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200100#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تشغيل مرافق النقل المائي الترفيهي",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "77303",
@@ -2402,7 +3299,10 @@
       "sijilatId": "200113",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200113#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تأجير معدات النقل المائي والتأجير التشغيلي لها",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "774",
@@ -2410,7 +3310,10 @@
       "sijilatId": "200117",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200117#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تأجير حقوق الملكية الفكرية والمنتجات المماثلة باستثناء المصنفات المحمية بحقوق المؤلف",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "7810",
@@ -2418,7 +3321,10 @@
       "sijilatId": "200617",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200617#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "استقطاب وترشيح شاغلي المناصب التنفيذية العليا",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "7911-3",
@@ -2426,7 +3332,10 @@
       "sijilatId": "200122",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200122#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكتب سفر – البيع المباشر لشركة طيران تعمل في البحرين",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "7911-4",
@@ -2434,7 +3343,10 @@
       "sijilatId": "200123",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200123#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكتب سفر – بيع خدمات النقل الجوي الخاص",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "791202-1",
@@ -2442,7 +3354,10 @@
       "sijilatId": "200124",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200124#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الرحلات البرية – النقل الداخلي للسياح",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "791203-1",
@@ -2450,7 +3365,10 @@
       "sijilatId": "200126",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200126#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الرحلات البحرية والغوص دون صيد اللؤلؤ",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "791203-2",
@@ -2458,7 +3376,10 @@
       "sijilatId": "200127",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200127#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الرحلات البحرية والغوص مع صيد اللؤلؤ",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "79902",
@@ -2466,7 +3387,10 @@
       "sijilatId": "200128",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200128#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "حجز وبيع تذاكر الأنشطة الترفيهية باستثناء النقل الجوي",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "79903",
@@ -2474,7 +3398,10 @@
       "sijilatId": "200129",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200129#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات مساعدة الزوار",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "79904",
@@ -2482,7 +3409,10 @@
       "sijilatId": "200130",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200130#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكاتب تنسيق العلاج الطبي",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "799091",
@@ -2490,7 +3420,10 @@
       "sijilatId": "200131",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200131#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "نظام الحجز الحاسوبي للنقل الجوي",
+      "nameArStatus": "descriptive translation",
+      "sector": "trade"
     },
     {
       "code": "811",
@@ -2498,7 +3431,10 @@
       "sijilatId": "200134",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200134#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الخدمات المتكاملة لدعم المرافق باستثناء الحراسة والأمن",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "821-1",
@@ -2506,7 +3442,10 @@
       "sijilatId": "200138",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200138#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الخدمات الإدارية والمكتبية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "821-2",
@@ -2514,7 +3453,10 @@
       "sijilatId": "200507",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200507#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "حاضنات ومسرعات الأعمال",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "822",
@@ -2522,7 +3464,10 @@
       "sijilatId": "200139",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200139#iframe",
-      "detailReviewed": true
+      "detailReviewed": true,
+      "nameAr": "مراكز الاتصال",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "823-2",
@@ -2530,7 +3475,10 @@
       "sijilatId": "200140",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200140#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكاتب تنظيم المهرجانات السياحية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8291-1",
@@ -2538,7 +3486,10 @@
       "sijilatId": "200141",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200141#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وكالات تحصيل الديون ومكاتب المعلومات الائتمانية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8291-2",
@@ -2546,7 +3497,10 @@
       "sijilatId": "200622",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200622#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات استرداد الضرائب",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8292-2",
@@ -2554,7 +3508,10 @@
       "sijilatId": "200142",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200142#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تعبئة وتغليف المواد الغذائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8292-3",
@@ -2562,7 +3519,10 @@
       "sijilatId": "200143",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200143#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تعبئة وتغليف المواد الكيميائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8292-4",
@@ -2570,7 +3530,10 @@
       "sijilatId": "200144",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200144#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تعبئة وتغليف مستحضرات التجميل أو الأعشاب",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8292-5",
@@ -2578,7 +3541,10 @@
       "sijilatId": "200145",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200145#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تعبئة وتغليف الزيوت النباتية أو الحيوانية أو السمكية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8299-1",
@@ -2586,7 +3552,10 @@
       "sijilatId": "200146",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200146#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات دعم الأعمال الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "8299-3",
@@ -2594,7 +3563,10 @@
       "sijilatId": "200650",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200650#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وكيل التنفيذ",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "85101",
@@ -2602,7 +3574,10 @@
       "sijilatId": "200147",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200147#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التعليم قبل الابتدائي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "8521-1",
@@ -2610,7 +3585,10 @@
       "sijilatId": "200148",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200148#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مدرسة خاصة وطنية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "8521-2",
@@ -2618,7 +3596,10 @@
       "sijilatId": "200149",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200149#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "معهد تعليمي وطني",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "8522-1",
@@ -2626,7 +3607,10 @@
       "sijilatId": "200150",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200150#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مراكز ومعاهد التدريب الإداري والتجاري",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "8522-2",
@@ -2634,7 +3618,10 @@
       "sijilatId": "200606",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200606#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "المراكز والمعاهد المهنية والفنية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "8530",
@@ -2642,7 +3629,10 @@
       "sijilatId": "200151",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200151#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التعليم العالي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "854101",
@@ -2650,7 +3640,10 @@
       "sijilatId": "200152",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200152#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التدريب الرياضي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "854103",
@@ -2658,7 +3651,10 @@
       "sijilatId": "200153",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200153#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تعليم ركوب الخيل",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "8541041",
@@ -2666,7 +3662,10 @@
       "sijilatId": "200154",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200154#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تعليم الغوص بالمعدات",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "854105",
@@ -2674,7 +3673,10 @@
       "sijilatId": "200155",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200155#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تعليم الفنون القتالية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "854106",
@@ -2682,7 +3684,10 @@
       "sijilatId": "200156",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200156#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تعليم اللياقة البدنية واليوغا",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "854109",
@@ -2690,7 +3695,10 @@
       "sijilatId": "200157",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200157#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التعليم الرياضي والترفيهي الآخر",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "85421",
@@ -2698,7 +3706,10 @@
       "sijilatId": "200158",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200158#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مدرسة الفنون الأدائية والمسرح",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "854953",
@@ -2706,7 +3717,10 @@
       "sijilatId": "200160",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200160#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تصميم برامج التدريب",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "85499",
@@ -2714,7 +3728,10 @@
       "sijilatId": "200161",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200161#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة تعليمية أخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "854991",
@@ -2722,7 +3739,10 @@
       "sijilatId": "200162",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200162#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "التدريب في الطيران المدني",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "855-1",
@@ -2730,7 +3750,10 @@
       "sijilatId": "200163",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200163#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة الدعم التعليمي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "855-2",
@@ -2738,7 +3761,10 @@
       "sijilatId": "200626",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200626#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مكاتب الخدمات التعليمية للطلبة الدارسين في الخارج",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86101-1",
@@ -2746,7 +3772,10 @@
       "sijilatId": "200164",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200164#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشفى عام",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86101-2",
@@ -2754,7 +3783,10 @@
       "sijilatId": "200679",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200679#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشفى تعليمي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86102-1",
@@ -2762,7 +3794,10 @@
       "sijilatId": "200165",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200165#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشفى طبي تخصصي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86102-2",
@@ -2770,7 +3805,10 @@
       "sijilatId": "200668",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200668#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشفى جراحي تخصصي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86102-3",
@@ -2778,7 +3816,10 @@
       "sijilatId": "200669",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200669#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشفى تخصصي لأمراض النساء والولادة",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86102-4",
@@ -2786,7 +3827,10 @@
       "sijilatId": "200670",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200670#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشفى تخصصي للأطفال",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86102-5",
@@ -2794,7 +3838,10 @@
       "sijilatId": "200671",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200671#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشفى تخصصي لإعادة التأهيل",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86102-6",
@@ -2802,7 +3849,10 @@
       "sijilatId": "200672",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200672#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مستشفى جراحات اليوم الواحد",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86201-1",
@@ -2810,7 +3860,10 @@
       "sijilatId": "200700",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200700#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "عيادة طبية تخصصية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86201-2",
@@ -2818,7 +3871,10 @@
       "sijilatId": "200688",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200688#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "عيادة طبية تخصصية متنقلة",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86201-3",
@@ -2826,7 +3882,10 @@
       "sijilatId": "200689",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200689#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "عيادة طبية تخصصية على مدار 24 ساعة",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86203-1",
@@ -2834,7 +3893,10 @@
       "sijilatId": "200701",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200701#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "عيادة أسنان",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86203-2",
@@ -2842,7 +3904,10 @@
       "sijilatId": "200690",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200690#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "عيادة أسنان متنقلة",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86203-3",
@@ -2850,7 +3915,10 @@
       "sijilatId": "200691",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200691#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "عيادة أسنان على مدار 24 ساعة",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-1",
@@ -2858,7 +3926,10 @@
       "sijilatId": "200170",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200170#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز طبي عام",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-2",
@@ -2866,7 +3937,10 @@
       "sijilatId": "200500",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200500#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مرافق الرعاية التمريضية الإيوائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-3",
@@ -2874,7 +3948,10 @@
       "sijilatId": "200657",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200657#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز طبي متعدد التخصصات",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-4",
@@ -2882,7 +3959,10 @@
       "sijilatId": "200658",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200658#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز طبي تخصصي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-5",
@@ -2890,7 +3970,10 @@
       "sijilatId": "200659",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200659#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز طبي متنقل",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-6",
@@ -2898,7 +3981,10 @@
       "sijilatId": "200660",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200660#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز أسنان عام",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-7",
@@ -2906,7 +3992,10 @@
       "sijilatId": "200661",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200661#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز أسنان تخصصي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-8",
@@ -2914,7 +4003,10 @@
       "sijilatId": "200662",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200662#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز أسنان متعدد التخصصات",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "86209-9",
@@ -2922,7 +4014,10 @@
       "sijilatId": "200663",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200663#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز أسنان متنقل",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "862092-1",
@@ -2930,7 +4025,10 @@
       "sijilatId": "200665",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200665#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز أشعة شامل",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "862092-2",
@@ -2938,7 +4036,10 @@
       "sijilatId": "200171",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200171#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وحدة أشعة أولية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "862092-3",
@@ -2946,7 +4047,10 @@
       "sijilatId": "200666",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200666#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وحدة أشعة تخصصية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869002-1",
@@ -2954,7 +4058,10 @@
       "sijilatId": "200172",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200172#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مختبر طبي عام",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869002-2",
@@ -2962,7 +4069,10 @@
       "sijilatId": "200673",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200673#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مختبر طبي أولي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869002-3",
@@ -2970,7 +4080,10 @@
       "sijilatId": "200674",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200674#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مختبر طبي تخصصي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869002-4",
@@ -2978,7 +4091,10 @@
       "sijilatId": "200675",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200675#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وحدة سحب الدم",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869002-5",
@@ -2986,7 +4102,10 @@
       "sijilatId": "200676",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200676#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مختبر أسنان",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869002-6",
@@ -2994,7 +4113,10 @@
       "sijilatId": "200677",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200677#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مختبر النوم",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869003",
@@ -3002,7 +4124,10 @@
       "sijilatId": "200173",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200173#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز علاج طبيعي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869005-2",
@@ -3010,7 +4135,10 @@
       "sijilatId": "200175",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200175#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات الإسعاف الجوي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869007-1",
@@ -3018,7 +4146,10 @@
       "sijilatId": "200176",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200176#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز طب بديل",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869007-2",
@@ -3026,7 +4157,10 @@
       "sijilatId": "200678",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200678#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وحدة طب بديل",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-1",
@@ -3034,7 +4168,10 @@
       "sijilatId": "200702",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200702#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز إعادة التأهيل",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-2",
@@ -3042,7 +4179,10 @@
       "sijilatId": "200692",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200692#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز الأطراف الصناعية والأجهزة التقويمية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-3",
@@ -3050,7 +4190,10 @@
       "sijilatId": "200693",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200693#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز السمع والنطق",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-4",
@@ -3058,7 +4201,10 @@
       "sijilatId": "200694",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200694#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز رعاية وتثقيف الطفل والأم",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-5",
@@ -3066,7 +4212,10 @@
       "sijilatId": "200695",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200695#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز التغذية واختصاصيي الحميات",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-6",
@@ -3074,7 +4223,10 @@
       "sijilatId": "200696",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200696#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مركز الإرشاد النفسي",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-7",
@@ -3082,7 +4234,10 @@
       "sijilatId": "200697",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200697#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الطب عن بُعد",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-8",
@@ -3090,7 +4245,10 @@
       "sijilatId": "200698",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200698#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "خدمات الأشعة عن بُعد",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "869009-9",
@@ -3098,7 +4256,10 @@
       "sijilatId": "200699",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200699#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "وحدة المهن الصحية المساندة",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "872-1",
@@ -3106,7 +4267,10 @@
       "sijilatId": "200178",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200178#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مراكز إعادة التأهيل بعد الإدمان دون إيواء",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "872-2",
@@ -3114,7 +4278,10 @@
       "sijilatId": "200664",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200664#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مراكز إعادة التأهيل بعد الإدمان مع الإيواء",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "873",
@@ -3122,7 +4289,10 @@
       "sijilatId": "200179",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200179#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة الرعاية الإيوائية لكبار السن وذوي الإعاقة",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "879",
@@ -3130,7 +4300,10 @@
       "sijilatId": "200180",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200180#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة الرعاية الإيوائية الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "881-1",
@@ -3138,7 +4311,10 @@
       "sijilatId": "200181",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200181#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "مراكز ذوي الإعاقة دون إيواء",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "881-2",
@@ -3146,7 +4322,10 @@
       "sijilatId": "200600",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200600#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الرعاية النهارية لكبار السن",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "88902",
@@ -3154,7 +4333,10 @@
       "sijilatId": "200182",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200182#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "رعاية الأطفال النهارية",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "88909",
@@ -3162,7 +4344,10 @@
       "sijilatId": "200183",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200183#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة العمل الاجتماعي الأخرى دون إيواء",
+      "nameArStatus": "descriptive translation",
+      "sector": "education"
     },
     {
       "code": "74902",
@@ -3170,7 +4355,10 @@
       "sijilatId": "200185",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200185#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة التثمين والتقييم",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "749031",
@@ -3178,7 +4366,10 @@
       "sijilatId": "200186",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200186#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاستشارات الأمنية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "749032",
@@ -3186,7 +4377,10 @@
       "sijilatId": "200187",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200187#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاستشارات الزراعية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "749033",
@@ -3194,7 +4388,10 @@
       "sijilatId": "200188",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200188#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاستشارات البيئية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "7490341",
@@ -3202,7 +4399,10 @@
       "sijilatId": "200189",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200189#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الاستشارات السياحية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "7490342",
@@ -3210,7 +4410,10 @@
       "sijilatId": "200190",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200190#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "استشارات الموارد المائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "7490343",
@@ -3218,7 +4421,10 @@
       "sijilatId": "200191",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200191#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الإرشاد الأسري",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "74909",
@@ -3226,7 +4432,10 @@
       "sijilatId": "200192",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200192#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الأنشطة المهنية والعلمية والفنية الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "professional"
     },
     {
       "code": "90001-2",
@@ -3234,7 +4443,10 @@
       "sijilatId": "200713",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200713#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إنتاج العروض المسرحية الحية والإنتاج المسرحي",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "90002",
@@ -3242,7 +4454,10 @@
       "sijilatId": "200194",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200194#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تشغيل قاعات الحفلات والمسارح والمرافق الفنية الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "90003",
@@ -3250,7 +4465,10 @@
       "sijilatId": "200195",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200195#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة النحاتين والرسامين ورسامي الكاريكاتير وغيرهم",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "90009",
@@ -3258,7 +4476,10 @@
       "sijilatId": "200197",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200197#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الأنشطة الإبداعية والفنية والترفيهية الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "9311",
@@ -3266,7 +4487,10 @@
       "sijilatId": "200201",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200201#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تشغيل المرافق الرياضية",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "9312",
@@ -3274,7 +4498,10 @@
       "sijilatId": "200202",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200202#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "أنشطة الأندية الرياضية الخاصة",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "931901",
@@ -3282,7 +4509,10 @@
       "sijilatId": "200203",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200203#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "منتجو الفعاليات الرياضية ومروجوها",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "9321",
@@ -3290,7 +4520,10 @@
       "sijilatId": "200204",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200204#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تشغيل مدن الملاهي والمتنزهات الترفيهية",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "9329",
@@ -3298,7 +4531,10 @@
       "sijilatId": "200205",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200205#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الأنشطة الترفيهية والترويحية الأخرى",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "932902-2",
@@ -3306,7 +4542,10 @@
       "sijilatId": "200207",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200207#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تأجير اليخوت والقوارب والدراجات المائية",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "932910",
@@ -3314,7 +4553,10 @@
       "sijilatId": "200208",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200208#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "تشغيل قاعات ومرافق الألعاب الترفيهية والترويح",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "9512",
@@ -3322,7 +4564,10 @@
       "sijilatId": "200210",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200210#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "إصلاح أجهزة الاتصالات",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     },
     {
       "code": "9602-1",
@@ -3330,7 +4575,12 @@
       "sijilatId": "200494",
       "status": "Not Restricted",
       "source": "https://www.sijilat.bh/public-activity-search/activity-details-new.aspx?act_cd=200494#iframe",
-      "detailReviewed": false
+      "detailReviewed": false,
+      "nameAr": "الحلاقة والعناية بالجمال للرجال",
+      "nameArStatus": "descriptive translation",
+      "sector": "other"
     }
-  ]
+  ],
+  "translationNotice": "Arabic labels are descriptive translations by PACT for search convenience; the official Sijilat activity code, linked record and current licensing terms govern.",
+  "translationUpdated": "2026-12-24"
 }
