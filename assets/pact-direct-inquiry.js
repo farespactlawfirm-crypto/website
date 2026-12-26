@@ -6,6 +6,7 @@ const timeout=ms=>typeof AbortSignal.timeout==="function"?AbortSignal.timeout(ms
 const widgets=[];
 roots.forEach((root,i)=>{
  const mail=root.querySelector("[data-email]"),actions=root.querySelector(".pact-intake-actions");if(!mail||!actions)return;
+ const notary=root.dataset.default==="notary";
  const form=document.createElement("form");form.className="pact-direct-inquiry";
  form.innerHTML=ar?
  '<label for="pact-direct-email-'+i+'">بريدك الإلكتروني (للرد على طلبك)</label><input id="pact-direct-email-'+i+'" type="email" name="email" required autocomplete="email" maxlength="254" placeholder="name@example.com" dir="ltr"><p class="pact-small" data-help>جارٍ التحقق من خدمة الإرسال المباشر. لا ترسل مستندات أو معلومات سرية في المرحلة الأولى.</p><div data-captcha hidden></div><div class="pact-honeypot" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="pact-send-direct" type="submit" disabled>إرسال الطلب مباشرة إلى المكتب</button><p data-status role="status" aria-live="polite"></p>':
@@ -13,10 +14,10 @@ roots.forEach((root,i)=>{
  actions.before(form);
  const field=form.elements.email,button=form.querySelector("button"),status=form.querySelector("[data-status]"),help=form.querySelector("[data-help]");
  const showEmailFallback=()=>{mail.hidden=false;mail.style.display="";mail.textContent="contact@pactlawfirm.com";};
- mail.href="mailto:contact@pactlawfirm.com";showEmailFallback();
+ mail.href="mailto:contact@pactlawfirm.com";if(notary){mail.hidden=true;mail.style.display="none";button.textContent=tr("Send notarization request","إرسال طلب توثيق");}else showEmailFallback();
  const requiredFields=()=>Array.from(root.querySelectorAll("[data-intake-required]")).filter(el=>!el.disabled&&!el.closest("fieldset[disabled]"));
  const validateExtra=()=>requiredFields().every(el=>el.checkValidity()||el.reportValidity());
- const note=root.querySelector(".pact-intake-actions + .pact-small")||Array.from(root.querySelectorAll(".pact-small")).filter(p=>!form.contains(p)).at(-1);if(note)note.textContent=tr("The firm replies by email. You may also write directly to the address above.","يرد المكتب عليك بالبريد الإلكتروني. ويمكنك أيضاً مراسلتنا عبر العنوان أعلاه.");
+ const note=root.querySelector(".pact-notary-notice")||root.querySelector(".pact-intake-actions + .pact-small")||Array.from(root.querySelectorAll(".pact-small")).filter(p=>!form.contains(p)).at(-1);if(note&&!notary)note.textContent=tr("The firm replies by email. You may also write directly to the address above.","يرد المكتب عليك بالبريد الإلكتروني. ويمكنك أيضاً مراسلتنا عبر العنوان أعلاه.");
  const getDraft=()=>{root.pactUpdateInquiry?.();return root.pactInquiryMessage||"";};
  let directReady=false,token="",busy=false,done=false,widget;
  const setButton=()=>{button.disabled=!directReady||!token||busy||done};
@@ -25,20 +26,22 @@ roots.forEach((root,i)=>{
    if(!validateExtra()||!form.reportValidity())return;
    busy=true;setButton();status.textContent=tr("Sending your request…","جارٍ إرسال طلبك…");
    try{
-     const draft=getDraft();if(!draft.trim())throw Error("empty request");
+     let draft=getDraft();if(!draft.trim())throw Error("empty request");
+     const privateFields=[...root.querySelectorAll("[data-private-intake-field]")].filter(el=>!el.disabled&&!el.closest("fieldset[disabled]"));
+     if(notary)for(const el of privateFields){const value=el.value.trim();if(value)draft+="\n"+el.dataset.privateIntakeField+": "+value;}
      const r=await fetch(api,{method:"POST",credentials:"omit",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:field.value.trim(),message:draft,token,website:form.elements.website.value}),signal:timeout(15000)});
      const result=await r.json();if(!r.ok||!result.ok||typeof result.reference!=="string")throw Error("submission failed");
-     done=true;status.textContent=tr("Your request was accepted for delivery. Reference: ","تم قبول طلبك للإرسال إلى المكتب. الرقم المرجعي: ")+result.reference;field.disabled=true;button.textContent=tr("Request submitted","تم إرسال الطلب");
+     done=true;for(const el of root.querySelectorAll("[data-private-intake-field]")){el.value="";el.disabled=true;}status.textContent=tr("Your request was accepted for delivery. Reference: ","تم قبول طلبك للإرسال إلى المكتب. الرقم المرجعي: ")+result.reference;field.disabled=true;button.textContent=notary?tr("Notarization request submitted","تم إرسال طلب التوثيق"):tr("Request submitted","تم إرسال الطلب");
    }catch{showEmailFallback();status.textContent=tr("We could not confirm delivery. Please try again or email contact@pactlawfirm.com.","لم يتم تأكيد تسليم الطلب. يرجى المحاولة مجدداً أو مراسلتنا على contact@pactlawfirm.com.")}
    finally{busy=false;token="";setButton();if(!done)window.turnstile?.reset(widget)}
  });
- const unavailable=()=>{directReady=false;token="";setButton();button.hidden=true;form.querySelector("[data-captcha]").hidden=true;showEmailFallback();help.textContent=tr("Please write directly to contact@pactlawfirm.com for your request.","يرجى مراسلتنا مباشرة على contact@pactlawfirm.com لإرسال طلبك.");};
+ const unavailable=()=>{directReady=false;token="";setButton();button.hidden=true;form.querySelector("[data-captcha]").hidden=true;showEmailFallback();help.textContent=notary?tr("For initial coordination, write to contact@pactlawfirm.com without ID numbers or attachments.","للتنسيق الأولي يرجى مراسلة contact@pactlawfirm.com دون أرقام شخصية أو مرفقات."):tr("Please write directly to contact@pactlawfirm.com for your request.","يرجى مراسلتنا مباشرة على contact@pactlawfirm.com لإرسال طلبك.");};
  widgets.push({unavailable,activate(config){
    const captcha=form.querySelector("[data-captcha]");
    try{
     captcha.hidden=false;
     widget=window.turnstile.render(captcha,{sitekey:config.sitekey,action:"pact_inquiry",appearance:"always",callback:t=>{token=t;setButton()},"expired-callback":()=>{token="";setButton()},"error-callback":()=>{token="";setButton();showEmailFallback();status.textContent=tr("Please try verification again or write to our email address.","يرجى إعادة التحقق أو مراسلتنا بالبريد.")}});
-    directReady=true;captcha.hidden=false;button.hidden=false;help.textContent=tr("Enter your email and send your request directly. We will respond by email. Please do not submit confidential documents or sensitive details.","أدخل بريدك الإلكتروني وأرسل الطلب مباشرة. سنرد عليك بالبريد. لا ترسل مستندات أو تفاصيل سرية.");
+    directReady=true;captcha.hidden=false;button.hidden=false;help.textContent=notary?tr("Submit the requested ID numbers through this form only. Do not send ID images or additional confidential documents.","أرسل الأرقام الشخصية المطلوبة عبر هذا النموذج فقط. لا ترسل صور الهويات أو مستندات سرية إضافية."):tr("Enter your email and send your request directly. We will respond by email. Please do not submit confidential documents or sensitive details.","أدخل بريدك الإلكتروني وأرسل الطلب مباشرة. سنرد عليك بالبريد. لا ترسل مستندات أو تفاصيل سرية.");
     setButton();
     setTimeout(()=>{if(!token&&!done&&!busy){showEmailFallback();status.textContent=tr("Complete the security check to submit directly, or write to our email address.","أكمل التحقق الأمني للإرسال المباشر، أو راسلنا بالبريد.");}},12000);
    }catch{captcha.hidden=true;unavailable()}

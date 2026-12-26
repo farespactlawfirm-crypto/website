@@ -13,3 +13,5 @@
 @media print{.pact-mobile-cta{display:none!important}body{padding-bottom:0}}
 
 .pact-notary-group{padding:14px 16px;margin:18px 0;border:1px solid #d5dde2;border-radius:10px;min-width:0;background:#f7fafb}.pact-notary-group legend{padding:0 7px;font-weight:600;color:#0a2839}.pact-notary-group[hidden]{display:none!important}.pact-notary-group .pact-note{font-size:.91rem;line-height:1.65;margin:12px 0 0;color:#405365}.pact-intake-actions a[data-email]{background:#fff;color:#0a2839;border-color:#c4cfd6;border-radius:8px;overflow-wrap:anywhere}.pact-intake #notary-mode-note:empty{display:none}
+
+.pact-notary-notice{font-size:clamp(16px,2vw,18px);line-height:1.75;font-weight:650;background:#f0f6f7;color:#0a2839;border-inline-start:4px solid #0a2839;padding:15px 18px;border-radius:8px;margin-top:18px!important}.pact-intake-actions.pact-notary-fallback{margin:6px 0 0}.pact-notary-fallback a[data-email]{min-height:auto!important;padding:6px 0!important;border:0!important;background:transparent!important;text-decoration:underline;font-size:.9rem}.pact-notary-fallback a[hidden]{display:none!important}

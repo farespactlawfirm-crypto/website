@@ -9181,7 +9181,7 @@
       "url": "https://pactlawfirm.com/notarization-bahrain",
       "language": "en",
       "title": "Notarization Coordination in Bahrain | PACT Law Firm",
-      "description": "Request coordination of powers of attorney, company documents and notarization in Bahrain. Independent licensed notaries; separate coordination fees confirmed in advance.",
+      "description": "Free coordination of notarization in Bahrain with independent licensed notaries. No PACT coordination fee; pay the notarization fees directly to the notary.",
       "heading": "Notarization coordination in Bahrain",
       "passages": [
         {
@@ -9218,11 +9218,11 @@
         },
         {
           "heading": "Coordination process",
-          "text": "Submit the type of transaction, contact details and preferred time. Do not upload IDs or legal documents at this stage."
+          "text": "Submit the transaction details and required personal ID numbers using the website form. Do not send ID images or legal documents at this stage."
         },
         {
           "heading": "Coordination process",
-          "text": "PACT reviews the request, confirms applicable coordination fees separately and checks availability."
+          "text": "PACT reviews the request and checks availability at no coordination charge."
         },
         {
           "heading": "Coordination process",
@@ -9238,7 +9238,7 @@
         },
         {
           "heading": "How much will the service cost?",
-          "text": "PACT's coordination, follow-up and facilitation fee is separate from any official or notary fees. We confirm both categories, as applicable, before you proceed. No fixed fee is promised on this page."
+          "text": "PACT provides coordination free of charge to clients and website visitors. You pay the applicable notarization fees directly to the independent licensed notary, who confirms the amount before proceeding."
         },
         {
           "heading": "Can I arrange a power of attorney remotely?",
@@ -9250,11 +9250,19 @@
         },
         {
           "heading": "What information do you need to begin?",
-          "text": "For a non-corporate transaction, give your full name as shown on your ID, phone, email and appointment format. Address is optional. For a power of attorney, the agent's full name and phone are required. The principal's personal ID number and, where applicable, the agent's personal ID number must be provided through an agreed secure channel before completion. ID copies are optional to expedite coordination. For company formation or amendment, provide your name, phone, email, Sijilat application number and appointment format."
+          "text": "For a non-corporate transaction, provide your full name as shown on your ID, personal ID number, phone, email and appointment format. Address is optional. For a power of attorney, the agent's full name, personal ID number and phone are required. ID copies are optional and may be requested separately. For company formation or amendment, provide your name, phone, email, Sijilat application number and appointment format."
         },
         {
           "heading": "Who receives my information?",
-          "text": "The initial request goes to PACT. Contact details and documents are only shared with an identified notary when needed and with your agreement, using an appropriate channel."
+          "text": "The initial request, including any requested personal ID numbers, goes to PACT's office email addresses for coordination. Information is shared only with an identified notary when needed and with your agreement. ID images may be requested separately."
+        },
+        {
+          "heading": "Free coordination",
+          "text": "PACT charges no notarization coordination fee. Pay the applicable notarization fees directly to the independent licensed notary."
+        },
+        {
+          "heading": "How coordination works",
+          "text": "After reviewing your request, PACT will coordinate with a group of independent licensed notaries. An available notary will contact you directly by email or phone to arrange your transaction. Personal ID numbers are not shared with the group."
         }
       ]
     },
@@ -9262,7 +9270,7 @@
       "url": "https://pactlawfirm.com/ar-notarization-bahrain",
       "language": "ar",
       "title": "تسهيل وتنسيق معاملات التوثيق في البحرين | PACT",
-      "description": "اطلب تنسيق التوكيلات وعقود الشركات ومعاملات التوثيق في البحرين مع موثقين مستقلين ومرخصين. أتعاب التنسيق منفصلة عن رسوم التوثيق وتؤكد مسبقاً.",
+      "description": "خدمة مجانية لتنسيق معاملات التوثيق في البحرين مع كتّاب عدل مستقلين ومرخصين؛ تُدفع رسوم التوثيق مباشرة إلى كاتب العدل.",
       "heading": "تسهيل وتنسيق معاملات التوثيق في البحرين",
       "passages": [
         {
@@ -9299,11 +9307,11 @@
         },
         {
           "heading": "آلية التنسيق",
-          "text": "أرسل نوع المعاملة وبيانات التواصل والوقت المناسب دون رفع الهويات أو المستندات القانونية في هذه المرحلة."
+          "text": "أرسل بيانات المعاملة والأرقام الشخصية المطلوبة عبر نموذج الموقع دون إرفاق صور الهويات أو المستندات القانونية في هذه المرحلة."
         },
         {
           "heading": "آلية التنسيق",
-          "text": "يراجع PACT الطلب ويؤكد أتعاب التنسيق منفصلة ويتحقق من إمكانية ترتيب الموعد."
+          "text": "يراجع PACT الطلب ويتحقق من إمكانية ترتيب الموعد دون أي أتعاب للتنسيق."
         },
         {
           "heading": "آلية التنسيق",
@@ -9319,7 +9327,7 @@
         },
         {
           "heading": "كم تبلغ تكلفة الخدمة؟",
-          "text": "أتعاب المكتب للتنسيق والمتابعة وتسهيل الإجراءات منفصلة عن الرسوم الرسمية ورسوم الموثق. نؤكد كل فئة بحسب المعاملة قبل المضي فيها. لا يوجد سعر ثابت معلن في هذه الصفحة."
+          "text": "خدمة التنسيق والمتابعة مجانية لعملاء المكتب وزوّار الموقع. تُدفع رسوم التوثيق مباشرة إلى كاتب العدل المستقل المرخّص، وهو من يؤكد قيمتها قبل المضي في المعاملة."
         },
         {
           "heading": "هل يمكن ترتيب التوكيل عن بُعد؟",
@@ -9331,11 +9339,19 @@
         },
         {
           "heading": "ما البيانات المطلوبة مبدئياً؟",
-          "text": "للمعاملات غير المتعلقة بعقود الشركات، أدخل الاسم الكامل كما في الهوية والهاتف والبريد الإلكتروني وطريقة الموعد، والعنوان اختياري. وفي التوكيلات يلزم اسم الوكيل الكامل وهاتفه. الرقم الشخصي للموكل ورقم هوية الوكيل عند الاقتضاء مطلوبان لاستكمال المعاملة عبر قناة آمنة متفق عليها، وصور الهويات اختيارية لتسريع التنسيق. لعقد التأسيس أو تعديله، أدخل الاسم والهاتف والبريد الإلكتروني ورقم طلب سجلات وطريقة الموعد."
+          "text": "للمعاملات غير المتعلقة بعقود الشركات، أدخل الاسم الكامل كما في الهوية والرقم الشخصي والهاتف والبريد الإلكتروني وطريقة الموعد، والعنوان اختياري. وفي التوكيلات يلزم الاسم الكامل للموكل إليه ورقمه الشخصي وهاتفه. صور الهويات اختيارية لتسريع التنسيق ويمكن طلبها لاحقاً. لعقد التأسيس أو تعديله، أدخل الاسم والهاتف والبريد الإلكتروني ورقم طلب سجلات وطريقة الموعد."
         },
         {
           "heading": "من يتلقى بياناتي؟",
-          "text": "يصل الطلب الأولي إلى PACT. لا تُشارك بيانات التواصل والوثائق إلا مع موثق محدد عند الحاجة وبموافقتك وعبر قناة مناسبة."
+          "text": "يصل الطلب الأولي، بما فيه الأرقام الشخصية المطلوبة، إلى بريد مكتب PACT لأغراض التنسيق. لا تُشارك البيانات إلا مع موثق محدد عند الحاجة وبموافقتك، ويمكن طلب صور الهويات لاحقاً."
+        },
+        {
+          "heading": "التنسيق مجاناً",
+          "text": "مكتب PACT لا يتقاضى أتعاب تنسيق معاملات التوثيق. رسوم التوثيق تُدفع مباشرة إلى كاتب العدل المستقل المرخّص."
+        },
+        {
+          "heading": "كيف يتم التنسيق؟",
+          "text": "بعد مراجعة طلبك، سننسّق مع مجموعة من كتّاب العدل المستقلين والمرخّصين، وسيقوم كاتب العدل المتوفر لخدمتكم بالتواصل معكم مباشرة عبر البريد الإلكتروني أو الهاتف لترتيب المعاملة. لا تُشارك الأرقام الشخصية مع المجموعة."
         }
       ]
     }
