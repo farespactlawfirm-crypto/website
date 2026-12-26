@@ -1,6 +1,6 @@
 {
   "name": "PACT Law Firm public website knowledge index",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "description": "Text extracted from published PACT pages. Use the source URL to verify current information; fees and activity eligibility are estimates or conditional where indicated. This index does not provide individual legal advice. Never submit confidential data to a search engine.",
   "languages": [
     "en",
@@ -70,6 +70,10 @@
         {
           "heading": "Legal Insights",
           "text": "Firm profiles: Lawzana · LinkedIn."
+        },
+        {
+          "heading": "Independent firm profiles",
+          "text": "Read client feedback on Google Maps and explore PACT's Lawzana and LinkedIn profiles."
         }
       ]
     },
@@ -135,6 +139,10 @@
         {
           "heading": "المعرفة القانونية",
           "text": "الملفات المهنية للمكتب: Lawzana · LinkedIn."
+        },
+        {
+          "heading": "ملفات المكتب المستقلة",
+          "text": "اطلع على تقييمات العملاء في Google Maps وملف المكتب في Lawzana وLinkedIn."
         }
       ]
     },
@@ -241,6 +249,42 @@
         {
           "heading": "استكشف مجالات ممارستنا.",
           "text": "تقدم هذه الصفحة معلومات عامة عن خدماتنا ولا تعد رأياً قانونياً في أي مسألة محددة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "العقد الموقع وشرط التحكيم والتعديلات والقواعد المشار إليها."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "تسلسل النزاع والإخطارات والمراسلات والطلبات المقترحة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "سجلات الدفعات أو التسليم أو التنفيذ والأوامر الإجرائية القائمة إن وجدت."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نراجع الاتفاق ومقر التحكيم والقواعد ونطاق الشرط والموقف الإجرائي."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "ندرس المطالبات والدفوع والأدلة والتكاليف والتسوية ونحدد التكليف والأتعاب."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نعد الاستراتيجية والمذكرات أو ننسق التمثيل أمام الجهة المتفق عليها بحسب الحاجة."
+        },
+        {
+          "heading": "هل كل نزاع تجاري يقبل التحكيم؟",
+          "text": "لا، ندرس الاتفاق والقواعد ومدى قابلية النزاع للتحكيم قبل التوصية بالمسار."
+        },
+        {
+          "heading": "هل يمكن مراجعة الشرط قبل حدوث النزاع؟",
+          "text": "نعم، نراجع صياغة الشرط والمقر واللغة والقانون المطبق والآليات الإجرائية."
+        },
+        {
+          "heading": "هل تضمنون تنفيذ حكم التحكيم؟",
+          "text": "لا، يعتمد الاعتراف والتنفيذ على القانون والحكم والإجراءات المطبقة."
         }
       ]
     },
@@ -1113,6 +1157,10 @@
         {
           "heading": "المعرفة القانونية",
           "text": "تعديلات الشركات ونقل الحصص"
+        },
+        {
+          "heading": "ملفات المكتب المستقلة",
+          "text": "اطلع على تقييمات العملاء في Google Maps وملف المكتب في Lawzana وLinkedIn."
         }
       ]
     },
@@ -1138,6 +1186,10 @@
         {
           "heading": "واتساب",
           "text": "راسل فريقنا"
+        },
+        {
+          "heading": "ملفات المكتب المستقلة",
+          "text": "اطلع على تقييمات العملاء في Google Maps وملف المكتب في Lawzana وLinkedIn."
         }
       ]
     },
@@ -1187,6 +1239,42 @@
         {
           "heading": "استكشف مجالات ممارستنا.",
           "text": "تقدم هذه الصفحة معلومات عامة عن خدماتنا ولا تعد رأياً قانونياً في أي مسألة محددة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "السجل التجاري ووثائق تأسيس الشركة إن وجدت."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "اتفاقات الشركاء الحالية أو مشروع العقد أو مذكرة شروط المعاملة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "المراسلات ذات الصلة وهيكل المعاملة المقترح والأهداف التجارية."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نحدد المعاملة والأطراف والهدف التجاري."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نتحقق من تعارض المصالح ونؤكد النطاق والأتعاب ونراجع الوثائق والمتطلبات."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نحدد المخاطر ونصوغ أو نراجع الوثائق ونناقش خطوات التنفيذ."
+        },
+        {
+          "heading": "هل تراجعون اتفاق الشركاء قبل التوقيع؟",
+          "text": "نعم، ندرس الحوكمة والتصويت وقيود نقل الحصص وآليات الخروج والحماية التجارية بحسب الهيكل المقترح."
+        },
+        {
+          "heading": "هل تراجعون العقود التجارية باللغتين؟",
+          "text": "نعم، نراجع الالتزامات والأداء والمقابل والمسؤولية والإنهاء وتسوية النزاعات ونقترح الصياغات المناسبة."
+        },
+        {
+          "heading": "هل توفرون دعماً قانونياً مستمراً للشركات؟",
+          "text": "يمكن بحث اشتراك قانوني وفق نطاق وأتعاب متفق عليهما."
         }
       ]
     },
@@ -1224,6 +1312,42 @@
         {
           "heading": "ناقش الاشتراك القانوني",
           "text": "خدمات قانون الشركات · تواصل معنا"
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "وصف الشركة وسجلها التجاري وهيكل الملكية والإدارة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "أنواع المسائل المتوقعة ومعدل الحاجة للدعم القانوني."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "العقود والسياسات وجهات الاتصال الداخلية اللازمة للنطاق المقترح."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نناقش الاحتياجات القانونية المتكررة وحجم العمل المتوقع."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نتفق كتابةً على النطاق والاستثناءات وآلية التواصل وأتعاب الاشتراك."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نتابع المسائل عند ورودها ونؤكد التكليف المنفصل للأعمال الخارجة عن النطاق."
+        },
+        {
+          "heading": "هل يمكن للشركات الصغيرة ترتيب اشتراك قانوني مستمر؟",
+          "text": "نعم، نناقش نطاقاً يناسب العمل القانوني المتوقع واحتياجات الشركة."
+        },
+        {
+          "heading": "هل يشمل الاشتراك جميع القضايا أو الطلبات التنظيمية؟",
+          "text": "يتحدد ذلك وفق الاتفاق المكتوب، ويتم تسعير الأعمال الخارجة عن النطاق بصورة منفصلة."
+        },
+        {
+          "heading": "هل يمكن تعديل النطاق مع نمو الشركة؟",
+          "text": "نعم، يمكن مراجعة نطاق الاشتراك وتعديله بالاتفاق."
         }
       ]
     },
@@ -1438,6 +1562,42 @@
         {
           "heading": "ما الذي تحتاج إلى تحضيره؟",
           "text": "خدمات قانون الشركات · تواصل معنا"
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "العقد أو أمر الشراء والفواتير وأدلة التسليم أو تقديم الخدمة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "كشف الحساب وسجل الدفعات والإقرارات والمراسلات."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "بيانات تعريف المدين والمطالبات والتسويات أو الحكم القائم إن وجد."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نراجع الوثائق ونحدد المبلغ والمدين وتاريخ الاستحقاق."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "ندرس المسارات والمواعيد ونحدد نطاق التحصيل والأتعاب."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نباشر التفاوض أو المطالبة أو الدعوى أو التنفيذ بحسب التكليف المتفق عليه."
+        },
+        {
+          "heading": "هل يمكن تحصيل الفواتير التجارية غير المدفوعة؟",
+          "text": "ندرس العقد والتسليم والدفعات والمدين والمتطلبات الإجرائية قبل تحديد مسار التحصيل."
+        },
+        {
+          "heading": "هل تساعدون الشركات الأجنبية في تحصيل ديون على مدين في البحرين؟",
+          "text": "ندرس التكليف عبر الحدود والأدلة والاختصاص ومتطلبات التمثيل."
+        },
+        {
+          "heading": "هل تضمنون تحصيل الدين؟",
+          "text": "لا، يعتمد التحصيل على الوقائع والمسار القانوني وظروف المدين وقابلية التنفيذ."
         }
       ]
     },
@@ -1487,55 +1647,147 @@
         {
           "heading": "استكشف مجالات ممارستنا.",
           "text": "تقدم هذه الصفحة معلومات عامة عن خدماتنا ولا تعد رأياً قانونياً في أي مسألة محددة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "العقد أو الفواتير والمراسلات والإخطارات ذات الصلة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "تسلسل الوقائع والمبالغ أو الطلبات والأدلة المؤيدة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "لائحة الدعوى أو إعلان المحكمة أو الحكم أو المواعيد الإجرائية إن وجدت."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نحدد النزاع والأطراف والمواعيد العاجلة ونتحقق من تعارض المصالح."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "ندرس الوثائق والأدلة والخيارات بما فيها التفاوض والتسوية."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نتفق على الأتعاب والنطاق قبل الصياغة أو التمثيل أو إجراءات التنفيذ."
+        },
+        {
+          "heading": "هل أتواصل مع محامٍ قبل استلام أوراق المحكمة؟",
+          "text": "قد تساعد المراجعة المبكرة في تحديد المواعيد والتسوية والمتطلبات. إذا تسلمت إعلاناً فأبلغنا بالتواريخ سريعاً عبر قناة آمنة."
+        },
+        {
+          "heading": "هل يمكن تسوية النزاع دون دعوى؟",
+          "text": "قد يكون التفاوض أو التسوية الموثقة ممكناً بحسب الأطراف وطبيعة النزاع."
+        },
+        {
+          "heading": "هل تتولون دعوى منظورة بالفعل؟",
+          "text": "نراجع الحالة الإجرائية وتوفر المستندات وتعارض المصالح قبل الاتفاق على التمثيل."
         }
       ]
     },
     {
       "url": "https://pactlawfirm.com/ar-employment",
       "language": "ar",
-      "title": "قانون العمل | PACT للمحاماة في البحرين",
-      "description": "خدمات واستشارات قانونية لأصحاب العمل والعاملين في البحرين.",
-      "heading": "قانون العمل",
+      "title": "محامي قانون العمل والحقوق العمالية في البحرين | PACT",
+      "description": "استشارات قانونية للعمال وأصحاب العمل في البحرين: عقود العمل، الفصل والمستحقات، الأجور والعمولات، النزاعات العمالية واللوائح الداخلية. اطلب استشارة.",
+      "heading": "قانون العمل والحقوق والاستشارات العمالية في البحرين",
       "passages": [
         {
-          "heading": "كيف يمكننا مساعدتك؟",
-          "text": "تنطوي مسائل العمل على التزامات تعاقدية ومتطلبات قانونية. نساعد أصحاب العمل والعاملين على فهم مراكزهم القانونية ومعالجة مسائل العمل، بدءاً من إعداد المستندات وصولاً إلى المنازعات الناشئة عند انتهاء العلاقة العمالية."
+          "heading": "نطاق الخدمة",
+          "text": "قد تمتد آثار القرارات العمالية إلى الدخل والاستقرار المهني واستمرارية أعمال الشركات. يقدم مكتب PACT المشورة القانونية منذ التفاوض على عقد العمل وحتى تعديل شروطه أو إنهاء العلاقة والتسوية. في مسائل القطاع الأهلي ندرس القانون رقم (36) لسنة 2012 وتعديلاته، والعقد واللوائح والوقائع ذات الصلة."
         },
         {
-          "heading": "عقود العمل",
-          "text": "إعداد ومراجعة عقود العمل والسياسات والمستندات ذات الصلة."
+          "heading": "عقود العمل وتعديل شروطها",
+          "text": "إعداد ومراجعة عقود العمل وعروض التوظيف وشروط الأجر والعمولات والمكافآت والمسؤوليات والإخطار والسرية والقيود التعاقدية. تقييم آثار التعديلات قبل التوقيع."
         },
         {
-          "heading": "الاستشارات العمالية",
-          "text": "المشورة بشأن خلافات العمل والالتزامات التعاقدية والإجراءات الداخلية."
+          "heading": "إنهاء الخدمة والاستقالة والمستحقات",
+          "text": "مراجعة ظروف الفصل أو الاستقالة والإخطار والأجور غير المدفوعة والإجازات والتعويضات ومستحقات نهاية الخدمة بحسب الأحوال، ومراجعة المخالصات قبل التوقيع."
         },
         {
-          "heading": "إنهاء الخدمة والتسويات",
-          "text": "مراجعة مستندات الإنهاء والإخطار وشروط التسوية."
+          "heading": "الأجور المتأخرة والعمولات والمكافآت",
+          "text": "تقييم الأساس التعاقدي والمستحقات المكتسبة من خلال كشوف الأجور وسياسات الحوافز والمراسلات وسجل الدفعات، وبيان خيارات المطالبة أو التسوية."
         },
         {
-          "heading": "المنازعات العمالية",
-          "text": "تقييم المطالبات والأدلة والتمثيل القانوني بحسب الأحوال."
+          "heading": "النزاعات العمالية والتسوية",
+          "text": "دراسة الأدلة والأساس القانوني للمطالبات وخيارات التسوية والتمثيل أمام الجهات والمحاكم المختصة عند الاتفاق على نطاق العمل، مع مراعاة المواعيد."
         },
         {
-          "heading": "الأسئلة الشائعة.",
-          "text": "هل يمكنكم مراجعة خطاب إنهاء الخدمة؟"
+          "heading": "استشارات أصحاب العمل ومراجعة اللوائح",
+          "text": "مراجعة اللوائح الداخلية والإجراءات التأديبية وسياسات الأجور والحوافز وإعادة الهيكلة وعقود العمل والوثائق قبل تنفيذ القرارات."
         },
         {
-          "heading": "الأسئلة الشائعة.",
-          "text": "نعم، ندرس المستندات وظروف العمل والمتطلبات القانونية المطبقة."
+          "heading": "استشارات للأفراد والشركات",
+          "text": "تحديد الموضوع والوثائق ومدى الاستعجال، ثم تقديم تقييم أولي أو رأي مكتوب بحسب نطاق العمل المتفق عليه. لا يُضمن ميعاد الإنجاز أو نتيجة معينة."
         },
         {
-          "heading": "الأسئلة الشائعة.",
-          "text": "هل تساعدون أصحاب العمل في إعادة الهيكلة؟"
+          "heading": "المستندات الأولية",
+          "text": "عقد العمل وعرض التوظيف وأي ملاحق أو تعديلات."
         },
         {
-          "heading": "الأسئلة الشائعة.",
-          "text": "نقدم المشورة بشأن الالتزامات العمالية والمستندات اللازمة لإعادة الهيكلة المقترحة."
+          "heading": "المستندات الأولية",
+          "text": "كشوف الرواتب والدفعات وسياسات العمولات والمكافآت والإجازات ذات الصلة."
         },
         {
-          "heading": "استكشف مجالات ممارستنا.",
-          "text": "تقدم هذه الصفحة معلومات عامة عن خدماتنا ولا تعد رأياً قانونياً في أي مسألة محددة."
+          "heading": "المستندات الأولية",
+          "text": "خطابات إنهاء الخدمة أو الاستقالة أو الإجراءات التأديبية أو التسوية والمراسلات المعنية."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "تسلسل الوقائع وتواريخها، وبالنسبة للشركات اللائحة أو الوثيقة محل البحث."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "اختر موضوع الاستشارة وحدد ما إذا كنت عاملاً أو صاحب عمل/ممثلاً لشركة."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "يؤكد الفريق الموعد والنطاق المقترح والأتعاب ويتحقق من تعارض المصالح قبل قبول التكليف."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "بعد الاتفاق على التكليف، تُسلّم الوثائق عبر قناة آمنة متفق عليها وتُدرس الوقائع والأحكام المطبقة."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "تُناقش المشورة وخيارات التسوية أو الإجراءات الرسمية مع تحديد نطاق العمل الإضافي كتابةً."
+        },
+        {
+          "heading": "ماذا أفعل قبل توقيع عقد عمل جديد أو مخالصة؟",
+          "text": "احصل على نسخة وراجع التعديلات والإبراء والإخطار والمستحقات المكتسبة قبل التوقيع، خصوصاً عند تغيير الراتب أو العمولة أو المسؤوليات."
+        },
+        {
+          "heading": "هل يمكن المطالبة بالأجور أو العمولات أو المكافآت؟",
+          "text": "ندرس استحقاق المبالغ بناءً على العقد واللوائح والأدلة والقانون المطبق. تختلف الحالات ولا يعد كل مبلغ تقديري مستحقاً بالضرورة."
+        },
+        {
+          "heading": "ماذا أفعل عند إنهاء خدمتي؟",
+          "text": "احتفظ بخطاب الإنهاء والوثائق وحدد التواريخ واطلب المشورة سريعاً لمعرفة الإجراءات والمستحقات والمواعيد المطبقة."
+        },
+        {
+          "heading": "هل تقدمون المشورة للشركات بشأن اللوائح وإعادة الهيكلة؟",
+          "text": "نعم، نراجع اللوائح وعقود العمل والوثائق التأديبية والتعديلات المقترحة في ضوء القواعد العمالية المطبقة."
+        },
+        {
+          "heading": "هل يلزم حضور المكتب للاستشارة الأولية؟",
+          "text": "ابدأ بالنموذج أو واتساب وسنؤكد وسيلة الموعد المناسبة ونطاق الاستشارة والأتعاب."
+        },
+        {
+          "heading": "كم تبلغ أتعاب الاستشارة العمالية؟",
+          "text": "تختلف بحسب الحاجة إلى استشارة أولية أو رأي مكتوب أو مراجعة مستندات أو تمثيل. يتم إبلاغك بالنطاق والأتعاب قبل قبول التكليف."
+        },
+        {
+          "heading": "هل توجد مواعيد للمطالبة بالحقوق العمالية؟",
+          "text": "تعتمد المواعيد على طبيعة المطالبة والأحكام المطبقة. ننصح بطلب المراجعة مبكراً وتحديد التواريخ دون افتراض مدة واحدة لكل المطالبات."
+        },
+        {
+          "heading": "هل تضمنون نتيجة التسوية أو الدعوى؟",
+          "text": "لا، نوضح الأدلة والقانون والخيارات، وتبقى النتيجة مرتبطة بالوقائع والأطراف والجهة المختصة."
+        },
+        {
+          "heading": "اطلب استشارة",
+          "text": "اختر الموضوع وصفة مقدم الطلب ثم أرسل الطلب إلى المكتب عبر النموذج أو واتساب."
         }
       ]
     },
@@ -3796,6 +4048,42 @@
         {
           "heading": "استكشف مجالات ممارستنا.",
           "text": "تقدم هذه الصفحة معلومات عامة عن خدماتنا ولا تعد رأياً قانونياً في أي مسألة محددة."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "عقد الإيجار أو البيع أو وثيقة الملكية والمستندات العقارية المعنية."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "سجلات السداد والإخطارات وأدلة حالة العقار والمراسلات."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "المواعيد والهدف من المعاملة أو النزاع."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نحدد الأطراف والعقار والمعاملة والتواريخ ذات الصلة."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نراجع العقد والأدلة والمتطلبات ونحدد النطاق والأتعاب."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نقدم المشورة بشأن التفاوض أو الوثائق أو التسوية أو التمثيل حسب الاتفاق."
+        },
+        {
+          "heading": "هل تراجعون عقود الإيجار السكني والتجاري؟",
+          "text": "نعم، ندرس الالتزامات والإخطار والمدفوعات والتأمين وشروط تسوية النزاع."
+        },
+        {
+          "heading": "هل تقدمون المشورة في نزاعات الإخلاء والأجرة؟",
+          "text": "نراجع عقد الإيجار وسجلات السداد والمراسلات والإخطارات والوضع الإجرائي قبل المشورة."
+        },
+        {
+          "heading": "هل تراجعون عقود بيع العقارات؟",
+          "text": "نراجع الوثائق والمخاطر التعاقدية والمعاملة المقترحة؛ وتخضع إجراءات النقل والتسجيل للجهات المختصة والمتطلبات المطبقة."
         }
       ]
     },
@@ -3849,6 +4137,42 @@
         {
           "heading": "الخدمات المالية",
           "text": "الخدمات المصرفية والمالية والتراخيص"
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "وصف النشاط وخطة العمل وهيكل الملكية المقترح."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "السجل والتراخيص والموافقات والسياسات الحالية إن وجدت."
+        },
+        {
+          "heading": "المستندات الأولية",
+          "text": "مراسلات الجهات التنظيمية ووصف تدفق الأموال أو المدفوعات أو التشغيل بحسب النشاط."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نحدد الإطار التنظيمي والجهة المختصة بحسب النشاط المقترح."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نراجع فجوات الوثائق والحوكمة والسياسات والموافقات ونحدد النطاق والأتعاب."
+        },
+        {
+          "heading": "آلية العمل",
+          "text": "نعد الدعم القانوني والتنظيمي للطلبات ونراجع الالتزامات المستمرة عند التكليف."
+        },
+        {
+          "heading": "هل تحددون ما إذا كان نشاط التكنولوجيا المالية يحتاج ترخيصاً من مصرف البحرين المركزي؟",
+          "text": "ندرس نموذج العمل والأنشطة وتدفق الأموال مقابل القواعد ذات الصلة. يعتمد التصنيف على الوقائع والمتطلبات التنظيمية."
+        },
+        {
+          "heading": "هل تضمنون الموافقة على الترخيص؟",
+          "text": "لا، القرار للجهة المنظمة المختصة؛ دورنا التقييم القانوني ودعم الطلب."
+        },
+        {
+          "heading": "هل تراجعون وثائق الامتثال للشركات القائمة؟",
+          "text": "نعم، بحسب القطاع والنطاق، بما في ذلك مراجعة الحوكمة والسياسات."
         }
       ]
     },
@@ -3930,6 +4254,10 @@
         {
           "heading": "قانون الطيران والملاحة البحرية والتجارة الدولية في البحرين",
           "text": "مساندة قانونية لشركات الطيران والسفر والملاحة والشحن والخدمات اللوجستية والمستوردين والمصدرين والمسافرين، من التراخيص والعقود إلى تسوية المنازعات. https://pactlawfirm.com/ar-aviation-maritime-trade"
+        },
+        {
+          "heading": "ملفات المكتب المستقلة",
+          "text": "اطلع على تقييمات العملاء في Google Maps وملف المكتب في Lawzana وLinkedIn."
         }
       ]
     },
@@ -4036,6 +4364,42 @@
         {
           "heading": "Explore our practice areas.",
           "text": "This page provides general information about our services and is not a legal opinion on any specific matter."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Signed agreement and any arbitration clause, amendments or incorporated rules."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Chronology of the dispute, notices, correspondence and proposed relief."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Payment, delivery or performance records; existing procedural orders if proceedings have begun."
+        },
+        {
+          "heading": "Our process",
+          "text": "Review the agreement, seat, rules, scope and procedural position."
+        },
+        {
+          "heading": "Our process",
+          "text": "Assess claims, defences, evidence, costs and settlement options; confirm instructions and fees."
+        },
+        {
+          "heading": "Our process",
+          "text": "Prepare strategy and filings or coordinate representation in the agreed forum as required."
+        },
+        {
+          "heading": "Does every commercial dispute qualify for arbitration?",
+          "text": "No. We assess the agreement, applicable rules and arbitrability before recommending a forum."
+        },
+        {
+          "heading": "Can you review a contract before arbitration becomes necessary?",
+          "text": "Yes. We can review the clause, seat, language, governing law and procedural mechanisms before a dispute."
+        },
+        {
+          "heading": "Can you guarantee enforcement of an award?",
+          "text": "No. Recognition and enforcement depend on the applicable law, award and relevant proceedings."
         }
       ]
     },
@@ -4904,6 +5268,10 @@
         {
           "heading": "Legal Insights",
           "text": "Company amendments and share transfers"
+        },
+        {
+          "heading": "Independent firm profiles",
+          "text": "Read client feedback on Google Maps and explore PACT's Lawzana and LinkedIn profiles."
         }
       ]
     },
@@ -4933,6 +5301,10 @@
         {
           "heading": "Visit our office.",
           "text": "Office 63, 6th Floor, Al-Rossais Tower, Road 1704, Diplomatic Area 317, Manama, Kingdom of Bahrain."
+        },
+        {
+          "heading": "Independent firm profiles",
+          "text": "Read client feedback on Google Maps and explore PACT's Lawzana and LinkedIn profiles."
         }
       ]
     },
@@ -4982,6 +5354,42 @@
         {
           "heading": "Explore our practice areas.",
           "text": "This page provides general information about our services and is not a legal opinion on any specific matter."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Commercial registration and constitutional documents, where available."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Current shareholder arrangements, draft contract or transaction term sheet."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Relevant correspondence, intended transaction structure and business objectives."
+        },
+        {
+          "heading": "Our process",
+          "text": "Identify the transaction, counterparties and commercial objective."
+        },
+        {
+          "heading": "Our process",
+          "text": "Confirm conflict checks, scope and agreed fees; review documents and relevant requirements."
+        },
+        {
+          "heading": "Our process",
+          "text": "Identify risks, negotiate or draft the required documents and agree next steps for implementation."
+        },
+        {
+          "heading": "Can you review a shareholders’ agreement before we sign?",
+          "text": "Yes. We assess governance, voting, transfer restrictions, exit mechanisms and commercial protections in the context of the proposed structure."
+        },
+        {
+          "heading": "Can you review a commercial contract in English or Arabic?",
+          "text": "Yes. We review relevant obligations, payments, liability, termination and dispute provisions and advise on the proposed wording."
+        },
+        {
+          "heading": "What if the business needs ongoing advice?",
+          "text": "We can discuss a tailored legal retainer with an agreed scope and fees."
         }
       ]
     },
@@ -5019,6 +5427,42 @@
         {
           "heading": "Discuss a retainer",
           "text": "Corporate legal services · Contact us"
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Business description, CR and ownership or management structure."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Types of anticipated matters and expected frequency of support."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Existing agreements, policies and internal contacts relevant to the proposed scope."
+        },
+        {
+          "heading": "Our process",
+          "text": "Discuss predictable legal needs and the expected volume of work."
+        },
+        {
+          "heading": "Our process",
+          "text": "Agree scope, exclusions, communication process and retainer fees in writing."
+        },
+        {
+          "heading": "Our process",
+          "text": "Review matters as they arise and confirm separate instructions for work outside the agreed scope."
+        },
+        {
+          "heading": "Can small businesses arrange ongoing legal advice?",
+          "text": "Yes. We discuss a suitable retainer scope based on expected legal work and business requirements."
+        },
+        {
+          "heading": "Does a retainer cover every court case or regulatory filing?",
+          "text": "Coverage depends on the written agreement. Work beyond the agreed scope is quoted separately."
+        },
+        {
+          "heading": "Can the scope evolve as the business grows?",
+          "text": "Yes. We can review the agreed scope and adjust it by agreement."
         }
       ]
     },
@@ -5233,6 +5677,42 @@
         {
           "heading": "What to prepare",
           "text": "Corporate legal services · Contact us"
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Contract, order, invoices and evidence of delivery or services."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Account statement, payment history, acknowledgements and correspondence."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Debtor identification and any demands, settlement proposals or existing judgment."
+        },
+        {
+          "heading": "Our process",
+          "text": "Review documents and determine claimed amount, debtor and maturity."
+        },
+        {
+          "heading": "Our process",
+          "text": "Assess available routes and relevant deadlines; agree fee and recovery scope."
+        },
+        {
+          "heading": "Our process",
+          "text": "Proceed with agreed negotiation, demand, claim or enforcement steps as appropriate."
+        },
+        {
+          "heading": "Can I recover unpaid commercial invoices?",
+          "text": "We assess the contract, delivery, payment history, debtor and relevant procedural requirements before advising on recovery."
+        },
+        {
+          "heading": "Can you collect a debt from a debtor in Bahrain if my company is overseas?",
+          "text": "We can assess cross-border instructions, evidence, jurisdiction and representation requirements."
+        },
+        {
+          "heading": "Do you guarantee collection?",
+          "text": "No. Recovery depends on the facts, legal route, debtor circumstances and enforceability."
         }
       ]
     },
@@ -5282,6 +5762,42 @@
         {
           "heading": "Explore our practice areas.",
           "text": "This page provides general information about our services and is not a legal opinion on any specific matter."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "The underlying agreement, invoices, key correspondence and notices."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Timeline, amount or relief sought, and relevant supporting evidence."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Any statement of claim, court notification, judgment or procedural deadlines."
+        },
+        {
+          "heading": "Our process",
+          "text": "Identify the dispute, opposing parties and urgent dates; check for conflicts."
+        },
+        {
+          "heading": "Our process",
+          "text": "Review documents, evidence and available options including negotiation and settlement."
+        },
+        {
+          "heading": "Our process",
+          "text": "Agree fees and scope before drafting, representation or enforcement work."
+        },
+        {
+          "heading": "Should I contact a lawyer before receiving court papers?",
+          "text": "Early review may help identify deadlines, possible settlement and requirements. If papers have been served, share dates promptly through a secure channel."
+        },
+        {
+          "heading": "Can a dispute be settled without proceedings?",
+          "text": "Depending on the parties and the issue, negotiation or a documented settlement may be possible."
+        },
+        {
+          "heading": "Can you act in an existing case?",
+          "text": "We assess the procedural status, document access and conflict position before agreeing representation."
         }
       ]
     },
@@ -5289,48 +5805,104 @@
       "url": "https://pactlawfirm.com/employment",
       "language": "en",
       "title": "Employment & Labour Lawyer in Bahrain | PACT Law Firm",
-      "description": "Legal support for employers and employees in Bahrain.",
-      "heading": "Employment & Labour Law",
+      "description": "Bahrain employment lawyers for employees and employers: employment contracts, termination, unpaid dues, commissions, labour disputes and workplace policies. Request a consultation.",
+      "heading": "Employment law and labour rights in Bahrain",
       "passages": [
         {
-          "heading": "How we can help.",
-          "text": "Employment matters often involve both contractual obligations and statutory requirements. PACT helps employers and employees understand their legal position and address workplace matters, from drafting employment documentation to resolving disputes arising at the end of employment."
+          "heading": "Service overview",
+          "text": "Employment decisions can affect income, professional reputation and business continuity. PACT advises on the legal relationship from recruitment and contract negotiation through changes to terms, termination and settlement. For private-sector employment, we assess the applicable law (Law No. 36 of 2012, as amended), the contract, workplace records and the facts of the case."
         },
         {
-          "heading": "Employment contracts",
-          "text": "Drafting and review of employment agreements, policies and related documentation."
+          "heading": "Employment contracts and changes",
+          "text": "Draft, review and negotiate employment agreements, remuneration, commission and bonus arrangements, job responsibilities, notice terms, confidentiality and restrictions. Evaluate proposed changes before signature."
         },
         {
-          "heading": "Workplace advisory",
-          "text": "Advice on workplace disputes, contractual obligations and internal employment procedures."
+          "heading": "Termination, resignation and end-of-service dues",
+          "text": "Review dismissal and resignation circumstances, notice, unpaid salary, accrued leave, compensation and end-of-service entitlements as applicable. Assess risks before agreeing to a release or signing a settlement."
         },
         {
-          "heading": "Termination and settlements",
-          "text": "Review of termination documentation, notice arrangements and proposed settlement terms."
+          "heading": "Unpaid wages, commissions and bonuses",
+          "text": "Assess contractual and accrued entitlements based on payroll, incentive schemes, written communications and payment records. Identify potential claims and available resolutions."
         },
         {
-          "heading": "Employment disputes",
-          "text": "Assessment of labour claims, supporting evidence and representation where applicable."
+          "heading": "Labour disputes and settlement",
+          "text": "Review evidence, contractual and statutory grounds, settlement options, and representation when agreed before competent authorities or courts. Assess deadlines early."
         },
         {
-          "heading": "Frequently asked questions.",
-          "text": "Can you review my termination letter?"
+          "heading": "Employer advice and internal policies",
+          "text": "Review workplace rules, disciplinary procedures, remuneration policies, restructuring, contracts and HR documentation. Advise on lawful, consistent processes before decisions are implemented."
         },
         {
-          "heading": "Frequently asked questions.",
-          "text": "Yes. We can assess the relevant documents, employment circumstances and applicable legal requirements."
+          "heading": "Consultations for individuals and businesses",
+          "text": "Discuss the issue, scope, documents and urgency; provide an initial assessment or a written opinion when agreed. No outcome or completion date is guaranteed."
         },
         {
-          "heading": "Frequently asked questions.",
-          "text": "Can you assist an employer with restructuring?"
+          "heading": "Initial documents",
+          "text": "Employment contract, offer letter and any amendments."
         },
         {
-          "heading": "Frequently asked questions.",
-          "text": "Yes. We can advise on employment-related obligations and the documentation required for a proposed restructuring."
+          "heading": "Initial documents",
+          "text": "Relevant payslips, payment records, commission or bonus schemes, and accrued-leave records."
         },
         {
-          "heading": "Explore our practice areas.",
-          "text": "This page provides general information about our services and is not a legal opinion on any specific matter."
+          "heading": "Initial documents",
+          "text": "Termination, resignation, disciplinary or settlement correspondence and relevant communications."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Chronology of relevant events, dates and documents. For companies, provide the policy or agreement at issue."
+        },
+        {
+          "heading": "Our process",
+          "text": "Choose the type of issue and identify whether you are an employee or an employer."
+        },
+        {
+          "heading": "Our process",
+          "text": "The team confirms availability, proposed scope, fees and conflict checks before accepting instructions."
+        },
+        {
+          "heading": "Our process",
+          "text": "Once engagement is agreed, provide documents through the agreed secure channel; the lawyer reviews the legal and factual position."
+        },
+        {
+          "heading": "Our process",
+          "text": "Discuss the advice, possible settlement or formal proceedings, and a written scope before further work."
+        },
+        {
+          "heading": "What should I do before signing a new employment contract or settlement?",
+          "text": "Obtain a copy and have the proposed changes, release, notice and accrued rights reviewed before signing, particularly if salary, commission or responsibility changes."
+        },
+        {
+          "heading": "Can I claim unpaid wages, commissions or bonuses?",
+          "text": "A lawyer can assess whether the amounts are due under the contract, policies, evidence and applicable law. The facts and timing matter; not every discretionary payment is an enforceable entitlement."
+        },
+        {
+          "heading": "What should I do if my employment is terminated?",
+          "text": "Keep the termination letter and records, note dates and obtain advice promptly about the applicable process, possible dues and any deadlines."
+        },
+        {
+          "heading": "Do you advise employers on policies and restructuring?",
+          "text": "Yes. We assess HR policies, contract wording, disciplinary documentation and proposed changes in light of the applicable employment rules."
+        },
+        {
+          "heading": "Do I need to attend the office for an initial consultation?",
+          "text": "Start with the form or WhatsApp. We will confirm the appropriate appointment format, scope and fees."
+        },
+        {
+          "heading": "How much does an employment consultation cost?",
+          "text": "The fee depends on whether you need initial oral advice, a written opinion, document review or representation. We confirm the fee and scope before instructions are accepted."
+        },
+        {
+          "heading": "Is there a time limit to bring a labour claim?",
+          "text": "Deadlines depend on the type of claim and applicable rules. Seek review promptly and provide relevant dates rather than assuming a single deadline applies."
+        },
+        {
+          "heading": "Can you guarantee a settlement or court result?",
+          "text": "No. We explain the evidence, applicable law and options; outcomes depend on the facts, parties and competent authority."
+        },
+        {
+          "heading": "Request consultation",
+          "text": "Choose your issue and role, then send your request to PACT through the form or WhatsApp."
         }
       ]
     },
@@ -7528,6 +8100,10 @@
         {
           "heading": "Aviation, Maritime & International Trade Law in Bahrain",
           "text": "Legal support for airlines, travel agencies, shipping and logistics businesses, importers, exporters and passengers — from regulatory approvals to contracts and disputes. https://pactlawfirm.com/aviation-maritime-trade"
+        },
+        {
+          "heading": "Independent firm profiles",
+          "text": "Read client feedback on Google Maps and explore PACT's Lawzana and LinkedIn profiles."
         }
       ]
     },
@@ -7887,6 +8463,42 @@
         {
           "heading": "Explore our practice areas.",
           "text": "This page provides general information about our services and is not a legal opinion on any specific matter."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Lease, sale agreement, title or other relevant property documents."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Payment records, notices, property condition records and correspondence."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Relevant deadlines and the proposed transaction or dispute objective."
+        },
+        {
+          "heading": "Our process",
+          "text": "Identify the parties, property, transaction and relevant dates."
+        },
+        {
+          "heading": "Our process",
+          "text": "Review the contract, evidence and applicable requirements; confirm scope and fees."
+        },
+        {
+          "heading": "Our process",
+          "text": "Advise on negotiations, documentation, settlement or representation, as agreed."
+        },
+        {
+          "heading": "Can you review a commercial or residential lease?",
+          "text": "Yes. We assess obligations, notice provisions, payments, security deposits and dispute provisions."
+        },
+        {
+          "heading": "Can you advise on an eviction or rent dispute?",
+          "text": "Yes. We review the lease, payment records, communications, notices and procedural position before giving advice."
+        },
+        {
+          "heading": "Can you assist with reviewing a property sale?",
+          "text": "We review documents, contractual risks and the proposed transaction; transfer or registration is subject to the competent authorities and applicable requirements."
         }
       ]
     },
@@ -7940,6 +8552,42 @@
         {
           "heading": "Financial sector services",
           "text": "Banking, Finance & Regulatory Licensing"
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Proposed business activity, business plan and ownership structure."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Current CR, licence, approvals and compliance policies, if any."
+        },
+        {
+          "heading": "Initial documents",
+          "text": "Communications with the regulator and description of customer funds, payment or operational flows where relevant."
+        },
+        {
+          "heading": "Our process",
+          "text": "Map the proposed activity to the applicable regulatory framework and competent authority."
+        },
+        {
+          "heading": "Our process",
+          "text": "Assess gaps in documentation, governance, policies and approvals; agree scope and fees."
+        },
+        {
+          "heading": "Our process",
+          "text": "Prepare legal or regulatory submission support and review ongoing obligations when instructed."
+        },
+        {
+          "heading": "Can you determine whether a planned fintech activity needs a CBB licence?",
+          "text": "We assess the exact business model, activities and financial flow against relevant CBB rules; classification depends on facts and regulatory requirements."
+        },
+        {
+          "heading": "Can you guarantee a licence approval?",
+          "text": "No. The competent regulator makes its decision; our role is legal assessment and application support."
+        },
+        {
+          "heading": "Do you review compliance documentation for existing companies?",
+          "text": "Yes, depending on the sector and agreed scope, including governance and policy review."
         }
       ]
     },
@@ -8534,6 +9182,168 @@
         {
           "heading": "المراجع الرسمية",
           "text": "قانون الجمارك الموحد لدول مجلس التعاون: https://bahrain.bh/wps/wcm/connect/c3e341be-a345-48ab-bcf2-bc25b5aa836b/Unified%2BCustoms%2BRegulation%2BLaw%2Bof%2Bthe%2BGCC%2BStates_en.pdf?CVID=m0H3E2q&MOD=AJPERES"
+        }
+      ]
+    },
+    {
+      "url": "https://pactlawfirm.com/notarization-bahrain",
+      "language": "en",
+      "title": "Notarization Coordination in Bahrain | PACT Law Firm",
+      "description": "Request coordination of powers of attorney, company documents and notarization in Bahrain. Independent licensed notaries; separate coordination fees confirmed in advance.",
+      "heading": "Notarization coordination in Bahrain",
+      "passages": [
+        {
+          "heading": "Our role",
+          "text": "This section facilitates and coordinates notarization requests to ensure fast completion between clients and licensed notaries public. All participating notaries are independent, officially licensed practitioners and are not affiliated with the firm; the firm’s role is limited to coordination and facilitation."
+        },
+        {
+          "heading": "Powers of attorney",
+          "text": "Coordination of general or special powers of attorney, company-related authorizations and signature arrangements, subject to the notary's requirements."
+        },
+        {
+          "heading": "Corporate documents",
+          "text": "Coordination of notarization requests for company formation documents, amendments, resolutions or related corporate instruments where applicable."
+        },
+        {
+          "heading": "Other notarization requests",
+          "text": "Coordination for eligible declarations, acknowledgments, signature certification and other notarization transactions, subject to the notary's independent assessment."
+        },
+        {
+          "heading": "Remote or in-person appointments",
+          "text": "We help identify available appointment options. The assigned notary determines the permitted procedure, required presence, identity verification and documents."
+        },
+        {
+          "heading": "Initial information",
+          "text": "Type of transaction and the purpose in general terms."
+        },
+        {
+          "heading": "Initial information",
+          "text": "Whether the applicant is acting personally or for a company."
+        },
+        {
+          "heading": "Initial information",
+          "text": "Preferred appointment and language. Identity documents and draft instruments are requested only through an agreed secure channel after review."
+        },
+        {
+          "heading": "Coordination process",
+          "text": "Submit the type of transaction, contact details and preferred time. Do not upload IDs or legal documents at this stage."
+        },
+        {
+          "heading": "Coordination process",
+          "text": "PACT reviews the request, confirms applicable coordination fees separately and checks availability."
+        },
+        {
+          "heading": "Coordination process",
+          "text": "With your agreement, a suitable independent licensed notary is identified. The notary confirms the required documents, fees, appointment and eligibility."
+        },
+        {
+          "heading": "Coordination process",
+          "text": "PACT confirms the arrangements with you. The notary independently carries out the notarization; PACT coordinates follow-up."
+        },
+        {
+          "heading": "Does PACT perform notarization itself?",
+          "text": "PACT coordinates and facilitates the transaction. The independent licensed notary performs the notarization and decides the requirements and legal eligibility."
+        },
+        {
+          "heading": "How much will the service cost?",
+          "text": "PACT's coordination, follow-up and facilitation fee is separate from any official or notary fees. We confirm both categories, as applicable, before you proceed. No fixed fee is promised on this page."
+        },
+        {
+          "heading": "Can I arrange a power of attorney remotely?",
+          "text": "Depending on the type of document, eligibility and the notary's assessment, electronic or in-person notarization may be available. See the Ministry of Justice's official electronic notarization portal."
+        },
+        {
+          "heading": "Will I receive an appointment immediately?",
+          "text": "We confirm availability with a suitable independent notary. Appointment times and completion depend on the transaction, required documents and the notary's availability."
+        },
+        {
+          "heading": "What information do you need to begin?",
+          "text": "Your name, email, type of transaction, preferred time and optional phone number. Do not send passports, CPR numbers, wills, contracts or confidential information through this public form."
+        },
+        {
+          "heading": "Who receives my information?",
+          "text": "The initial request goes to PACT. Contact details and documents are only shared with an identified notary when needed and with your agreement, using an appropriate channel."
+        }
+      ]
+    },
+    {
+      "url": "https://pactlawfirm.com/ar-notarization-bahrain",
+      "language": "ar",
+      "title": "تسهيل وتنسيق معاملات التوثيق في البحرين | PACT",
+      "description": "اطلب تنسيق التوكيلات وعقود الشركات ومعاملات التوثيق في البحرين مع موثقين مستقلين ومرخصين. أتعاب التنسيق منفصلة عن رسوم التوثيق وتؤكد مسبقاً.",
+      "heading": "تسهيل وتنسيق معاملات التوثيق في البحرين",
+      "passages": [
+        {
+          "heading": "دور المكتب",
+          "text": "يقدّم هذا القسم خدمة تسهيل وتنسيق معاملات التوثيق لتسريع إتمامها بين العميل وكتّاب العدل. الموثقون المتعاونون مستقلون ومرخصون رسمياً ولا يتبعون لمكتب المحاماة، ويقتصر دور المكتب على الربط والتنسيق وتسهيل الإجراءات."
+        },
+        {
+          "heading": "التوكيلات",
+          "text": "تنسيق التوكيلات العامة والخاصة وتفويضات الشركات وترتيبات التوقيع بحسب متطلبات الموثق."
+        },
+        {
+          "heading": "عقود ومستندات الشركات",
+          "text": "تنسيق توثيق عقود التأسيس والتعديلات والقرارات والمستندات المتعلقة بالشركات بحسب طبيعة المعاملة."
+        },
+        {
+          "heading": "معاملات التوثيق الأخرى",
+          "text": "تنسيق الإقرارات والمصادقة على التوقيع وغيرها من معاملات التوثيق التي يجيزها الموثق المستقل بحسب طبيعتها."
+        },
+        {
+          "heading": "المواعيد الحضورية أو المرئية",
+          "text": "نساعد في معرفة المواعيد المتاحة. يحدد الموثق المختص الإجراء المسموح ومتطلبات حضور الأطراف والتحقق من الهوية والوثائق."
+        },
+        {
+          "heading": "المعلومات الأولية",
+          "text": "نوع المعاملة والغرض العام منها."
+        },
+        {
+          "heading": "المعلومات الأولية",
+          "text": "هل مقدم الطلب يتصرف بصفته الشخصية أم نيابة عن شركة؟"
+        },
+        {
+          "heading": "المعلومات الأولية",
+          "text": "الموعد واللغة المفضلة. لا تُطلب الهويات ومشروعات الوثائق إلا بعد المراجعة وعبر قناة آمنة متفق عليها."
+        },
+        {
+          "heading": "آلية التنسيق",
+          "text": "أرسل نوع المعاملة وبيانات التواصل والوقت المناسب دون رفع الهويات أو المستندات القانونية في هذه المرحلة."
+        },
+        {
+          "heading": "آلية التنسيق",
+          "text": "يراجع PACT الطلب ويؤكد أتعاب التنسيق منفصلة ويتحقق من إمكانية ترتيب الموعد."
+        },
+        {
+          "heading": "آلية التنسيق",
+          "text": "بعد موافقتك، يُحدد موثق مستقل مرخص ومناسب للمعاملة. يؤكد الموثق المستندات والرسوم والموعد ومدى أهلية المعاملة."
+        },
+        {
+          "heading": "آلية التنسيق",
+          "text": "نؤكد الترتيبات معك؛ يتولى الموثق إجراءات التوثيق مستقلاً، ويتابع PACT التنسيق."
+        },
+        {
+          "heading": "هل يقوم مكتب PACT بعملية التوثيق بنفسه؟",
+          "text": "يقتصر دور المكتب على التنسيق والتسهيل. يتولى الموثق المستقل المرخص التوثيق ويحدد المتطلبات والأهلية القانونية."
+        },
+        {
+          "heading": "كم تبلغ تكلفة الخدمة؟",
+          "text": "أتعاب المكتب للتنسيق والمتابعة وتسهيل الإجراءات منفصلة عن الرسوم الرسمية ورسوم الموثق. نؤكد كل فئة بحسب المعاملة قبل المضي فيها. لا يوجد سعر ثابت معلن في هذه الصفحة."
+        },
+        {
+          "heading": "هل يمكن ترتيب التوكيل عن بُعد؟",
+          "text": "قد يكون التوثيق المرئي أو الحضوري متاحاً بحسب نوع الوثيقة والأهلية وتقييم الموثق. راجع بوابة وزارة العدل للتوثيق الإلكتروني."
+        },
+        {
+          "heading": "هل أحصل على موعد فوراً؟",
+          "text": "نتحقق من توفر الموعد لدى موثق مستقل مناسب. يعتمد الموعد ووقت الإنجاز على طبيعة المعاملة والوثائق وتوفر الموثق."
+        },
+        {
+          "heading": "ما البيانات المطلوبة مبدئياً؟",
+          "text": "الاسم والبريد الإلكتروني ونوع المعاملة والوقت المفضل مع رقم الهاتف اختيارياً. لا ترسل جوازات أو أرقام هويات أو وصايا أو عقوداً أو بيانات سرية في النموذج العام."
+        },
+        {
+          "heading": "من يتلقى بياناتي؟",
+          "text": "يصل الطلب الأولي إلى PACT. لا تُشارك بيانات التواصل والوثائق إلا مع موثق محدد عند الحاجة وبموافقتك وعبر قناة مناسبة."
         }
       ]
     }

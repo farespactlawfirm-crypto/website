@@ -1,10 +1,10 @@
 # PACT Law Firm | Bahrain
 
-> Bahrain-based law firm. Corporate law, commercial registration, company formation and other legal services. Public information in Arabic, English and Hindi. Last updated: 24 December 2026.
+> Bahrain-based law firm. Corporate law, commercial registration, company formation and other legal services. Public information in Arabic, English and Hindi. Last updated: 26 December 2026.
 
 ## Public search and machine-readable index
 
-- [Public website knowledge index (JSON)](https://pactlawfirm.com/ai-index.json): 69 canonical pages in English, Arabic and Hindi, with extracted passages, source URLs and the publication snapshot date. Use the linked original pages to verify context and current prices.
+- [Public website knowledge index (JSON)](https://pactlawfirm.com/ai-index.json): 71 canonical pages in English, Arabic and Hindi, with extracted passages, source URLs and the publication snapshot date. Use the linked original pages to verify context and current prices.
 - [Search PACT's public legal guides](https://pactlawfirm.com/ai-search): browser-local keyword retrieval over the same index. No paid AI service or generated legal answers.
 - The index is a public content snapshot, not an automatic live or semantic search API. Do not send client information or confidential questions.
 
@@ -93,3 +93,10 @@ Legal consultation and public guidance for air transport licensing, IATA travel 
 - [International Trade, Cargo & Logistics Law in Bahrain (English)](https://pactlawfirm.com/international-trade-cargo-law-bahrain) · [قانون التجارة الدولية والشحن والخدمات اللوجستية في البحرين (العربية)](https://pactlawfirm.com/ar-international-trade-cargo-law-bahrain)
 
 The public guides are general information reviewed on 22 December 2026, not individual legal advice or guaranteed compensation or approvals.
+
+## Employment law and notarization coordination (updated 26 December 2026)
+
+- [Employment law and labour rights](https://pactlawfirm.com/employment) · [Arabic](https://pactlawfirm.com/ar-employment): contracts, changes to terms, termination, outstanding wages and incentives, disputes, internal policies, documents and inquiry process. Fees are confirmed per scope.
+- [Notarization coordination](https://pactlawfirm.com/notarization-bahrain) · [Arabic](https://pactlawfirm.com/ar-notarization-bahrain): PACT facilitates coordination with independent licensed notaries, who perform the legal notarization; separate coordination and official/notary fees are confirmed before proceeding. The public intake collects basic contact and transaction preferences only. No appointment is guaranteed.
+- [Official electronic notarization portal](https://notary.moj.gov.bh/) and [official private notary list](https://notary.moj.gov.bh/ords/r/notary/notary/notary-list-public).
+- [Contact PACT](https://pactlawfirm.com/contact): direct website inquiry, WhatsApp and email.

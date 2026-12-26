@@ -15,11 +15,14 @@ roots.forEach((root,i)=>{
  let lastWa=null;
  // Keep only the WhatsApp fallback; email is submitted to the server.
  mail.hidden=true;mail.style.display="none";
- const note=Array.from(root.querySelectorAll(".pact-small")).find(p=>!form.contains(p));if(note)note.textContent=tr("You can also send your request via WhatsApp.","يمكنك أيضاً إرسال طلبك عبر واتساب.");
+ const showEmailFallback=()=>{mail.hidden=false;mail.style.display="";mail.textContent=tr("Open email message","فتح رسالة بريد إلكتروني");};
+ const requiredFields=()=>Array.from(root.querySelectorAll("[data-intake-required]"));
+ const validateExtra=()=>requiredFields().every(el=>el.checkValidity()||el.reportValidity());
+ const note=root.querySelector(".pact-intake-actions + .pact-small")||Array.from(root.querySelectorAll(".pact-small")).filter(p=>!form.contains(p)).at(-1);if(note)note.textContent=tr("WhatsApp is the quickest way to start a conversation. For email, use the form or write to contact@pactlawfirm.com.","واتساب هو أسرع وسيلة لبدء التواصل. وللتواصل بالبريد استخدم النموذج أو راسل contact@pactlawfirm.com.");
  const getDraft=()=>new URL(mail.href).searchParams.get("body")||"";
  const withEmail=msg=>field.value.trim()?msg+"\n"+tr("Reply email","البريد الإلكتروني للرد")+": "+field.value.trim():msg;
  wa.addEventListener("click",event=>{
-   if(!field.checkValidity()){event.preventDefault();field.reportValidity();return}
+   if(!validateExtra()||!field.checkValidity()){event.preventDefault();field.reportValidity();return}
    const url=new URL(wa.href), current=url.searchParams.get("text")||"";
    if(lastWa&&current===lastWa.text){url.searchParams.set("text",lastWa.original)}
    const original=url.searchParams.get("text")||"";const text=withEmail(original);
@@ -27,22 +30,23 @@ roots.forEach((root,i)=>{
  });
  let directReady=false,token="",busy=false,done=false,widget;
  const setButton=()=>{button.disabled=!directReady||!token||busy||done};
+ mail.addEventListener("click",event=>{if(!validateExtra()){event.preventDefault();return;}const url=new URL(mail.href);const draft=url.searchParams.get("body")||"";if(field.value.trim()&&!draft.includes(tr("Reply email","البريد الإلكتروني للرد")+":"))url.searchParams.set("body",withEmail(draft));mail.href=url.toString();});
  form.addEventListener("submit",async event=>{
    event.preventDefault();if(!directReady||busy||done||!token)return;
-   field.required=true;if(!form.reportValidity()){field.required=false;return;}
+   field.required=true;if(!validateExtra()||!form.reportValidity()){field.required=false;return;}
    busy=true;setButton();status.textContent=tr("Sending your request…","جارٍ إرسال طلبك…");
    try{
      const r=await fetch(api,{method:"POST",credentials:"omit",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:field.value.trim(),message:getDraft(),token,website:form.elements.website.value}),signal:timeout(15000)});
      const result=await r.json();if(!r.ok||!result.ok||typeof result.reference!=="string")throw Error("submission failed");
      done=true;status.textContent=tr("Your request was accepted for delivery. Reference: ","تم قبول طلبك للإرسال إلى المكتب. الرقم المرجعي: ")+result.reference;field.disabled=true;button.textContent=tr("Request submitted","تم إرسال الطلب");
-   }catch{status.textContent=tr("Delivery could not be confirmed. Please try again or use WhatsApp.","تعذر تأكيد وصول الطلب. حاول مرة أخرى أو استخدم واتساب.")}
+   }catch{showEmailFallback();status.textContent=tr("We could not confirm delivery. Please try again, contact us on WhatsApp or open an email message.","لم يتم تأكيد تسليم الطلب. يرجى المحاولة مجدداً أو التواصل عبر واتساب أو فتح رسالة بريدية.")}
    finally{busy=false;token="";field.required=false;setButton();if(!done)window.turnstile?.reset(widget)}
  });
- const unavailable=()=>{directReady=false;token="";setButton();help.textContent=tr("Direct email submission is temporarily unavailable. You can send your request via WhatsApp.","الإرسال المباشر غير متاح مؤقتاً. يمكنك إرسال طلبك عبر واتساب.");};
+ const unavailable=()=>{directReady=false;token="";setButton();button.hidden=true;form.querySelector("[data-captcha]").hidden=true;showEmailFallback();help.textContent=tr("For the quickest response, contact our team on WhatsApp. You may also write directly to contact@pactlawfirm.com using the email option below.","للتواصل الأسرع، راسل فريقنا عبر واتساب. يمكنك أيضاً مراسلة contact@pactlawfirm.com مباشرة باستخدام خيار البريد أدناه.");};
  widgets.push({unavailable,activate(config){
    const captcha=form.querySelector("[data-captcha]");
    try{
-    widget=window.turnstile.render(captcha,{sitekey:config.sitekey,action:"pact_inquiry",appearance:"interaction-only",callback:t=>{token=t;setButton()},"expired-callback":()=>{token="";setButton()},"error-callback":()=>{token="";setButton();status.textContent=tr("Verification failed. You may use WhatsApp instead.","تعذر التحقق. يمكنك المتابعة عبر واتساب.")}});
+    widget=window.turnstile.render(captcha,{sitekey:config.sitekey,action:"pact_inquiry",appearance:"always",callback:t=>{token=t;setButton()},"expired-callback":()=>{token="";setButton()},"error-callback":()=>{token="";setButton();showEmailFallback();status.textContent=tr("Please try the verification again, or contact us by WhatsApp or email.","يرجى إعادة التحقق أو التواصل عبر واتساب أو البريد.")}});
     directReady=true;captcha.hidden=false;button.hidden=false;help.textContent=tr("Enter your email and send your request directly. We will respond by email. Please do not submit confidential documents or sensitive details.","أدخل بريدك الإلكتروني وأرسل الطلب مباشرة. سنرد عليك بالبريد. لا ترسل مستندات أو تفاصيل سرية.");
     setButton();
    }catch{captcha.hidden=true;unavailable()}
