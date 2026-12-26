@@ -1184,10 +1184,6 @@
           "text": "مكتب 63، الطابق السادس، برج الرصيص، طريق 1704، المنطقة الدبلوماسية 317، المنامة، مملكة البحرين."
         },
         {
-          "heading": "واتساب",
-          "text": "راسل فريقنا"
-        },
-        {
           "heading": "ملفات المكتب المستقلة",
           "text": "اطلع على تقييمات العملاء في Google Maps وملف المكتب في Lawzana وLinkedIn."
         }
@@ -1771,7 +1767,7 @@
         },
         {
           "heading": "هل يلزم حضور المكتب للاستشارة الأولية؟",
-          "text": "ابدأ بالنموذج أو واتساب وسنؤكد وسيلة الموعد المناسبة ونطاق الاستشارة والأتعاب."
+          "text": "ابدأ بالنموذج  وسنؤكد وسيلة الموعد المناسبة ونطاق الاستشارة والأتعاب."
         },
         {
           "heading": "كم تبلغ أتعاب الاستشارة العمالية؟",
@@ -1787,7 +1783,7 @@
         },
         {
           "heading": "اطلب استشارة",
-          "text": "اختر الموضوع وصفة مقدم الطلب ثم أرسل الطلب إلى المكتب عبر النموذج أو واتساب."
+          "text": "اختر الموضوع وصفة مقدم الطلب ثم أرسل الطلب إلى المكتب عبر النموذج."
         }
       ]
     },
@@ -5295,10 +5291,6 @@
           "text": "Office 63, Al-Rosais Tower, Diplomatic Area 317, Manama, Kingdom of Bahrain"
         },
         {
-          "heading": "WhatsApp",
-          "text": "Message our team"
-        },
-        {
           "heading": "Visit our office.",
           "text": "Office 63, 6th Floor, Al-Rossais Tower, Road 1704, Diplomatic Area 317, Manama, Kingdom of Bahrain."
         },
@@ -5886,7 +5878,7 @@
         },
         {
           "heading": "Do I need to attend the office for an initial consultation?",
-          "text": "Start with the form or WhatsApp. We will confirm the appropriate appointment format, scope and fees."
+          "text": "Start with the form. We will confirm the appropriate appointment format, scope and fees."
         },
         {
           "heading": "How much does an employment consultation cost?",
@@ -5902,7 +5894,7 @@
         },
         {
           "heading": "Request consultation",
-          "text": "Choose your issue and role, then send your request to PACT through the form or WhatsApp."
+          "text": "Choose your issue and role, then send your request to PACT through the form."
         }
       ]
     },
@@ -9250,7 +9242,7 @@
         },
         {
           "heading": "Can I arrange a power of attorney remotely?",
-          "text": "Depending on the type of document, eligibility and the notary's assessment, electronic or in-person notarization may be available. See the Ministry of Justice's official electronic notarization portal."
+          "text": "Special powers of attorney and lawyer powers of attorney may be offered in person or by video, subject to the notary's confirmation of eligibility. For general powers of attorney, property sales, marriage contracts, wills, acknowledgments of debt and waivers, we arrange in-person appointments only. Company formation documents and amendments can be requested in person, or by video if all required signatories have eKey 2.0 and the notary confirms eligibility."
         },
         {
           "heading": "Will I receive an appointment immediately?",
@@ -9258,7 +9250,7 @@
         },
         {
           "heading": "What information do you need to begin?",
-          "text": "Your name, email, type of transaction, preferred time and optional phone number. Do not send passports, CPR numbers, wills, contracts or confidential information through this public form."
+          "text": "For a non-corporate transaction, give your full name as shown on your ID, phone, email and appointment format. Address is optional. For a power of attorney, the agent's full name and phone are required. The principal's personal ID number and, where applicable, the agent's personal ID number must be provided through an agreed secure channel before completion. ID copies are optional to expedite coordination. For company formation or amendment, provide your name, phone, email, Sijilat application number and appointment format."
         },
         {
           "heading": "Who receives my information?",
@@ -9331,7 +9323,7 @@
         },
         {
           "heading": "هل يمكن ترتيب التوكيل عن بُعد؟",
-          "text": "قد يكون التوثيق المرئي أو الحضوري متاحاً بحسب نوع الوثيقة والأهلية وتقييم الموثق. راجع بوابة وزارة العدل للتوثيق الإلكتروني."
+          "text": "يجوز طلب التوكيل الخاص وتوكيل المحامي حضورياً أو مرئياً، وفق تأكيد الموثق لأهلية مقدم الطلب. للتوكيلات العامة وبيع العقارات وعقود الزواج والوصايا وإقرارات المديونية والتنازل، ننسق المواعيد الحضورية فقط. يمكن طلب توثيق عقود تأسيس الشركات وتعديلها حضورياً، أو مرئياً إذا كان لدى جميع الموقّعين المطلوبين المفتاح الإلكتروني eKey 2.0 وبعد تأكيد الموثق للأهلية."
         },
         {
           "heading": "هل أحصل على موعد فوراً؟",
@@ -9339,7 +9331,7 @@
         },
         {
           "heading": "ما البيانات المطلوبة مبدئياً؟",
-          "text": "الاسم والبريد الإلكتروني ونوع المعاملة والوقت المفضل مع رقم الهاتف اختيارياً. لا ترسل جوازات أو أرقام هويات أو وصايا أو عقوداً أو بيانات سرية في النموذج العام."
+          "text": "للمعاملات غير المتعلقة بعقود الشركات، أدخل الاسم الكامل كما في الهوية والهاتف والبريد الإلكتروني وطريقة الموعد، والعنوان اختياري. وفي التوكيلات يلزم اسم الوكيل الكامل وهاتفه. الرقم الشخصي للموكل ورقم هوية الوكيل عند الاقتضاء مطلوبان لاستكمال المعاملة عبر قناة آمنة متفق عليها، وصور الهويات اختيارية لتسريع التنسيق. لعقد التأسيس أو تعديله، أدخل الاسم والهاتف والبريد الإلكتروني ورقم طلب سجلات وطريقة الموعد."
         },
         {
           "heading": "من يتلقى بياناتي؟",
