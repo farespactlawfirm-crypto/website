@@ -46,9 +46,11 @@ roots.forEach((root,i)=>{
  widgets.push({unavailable,activate(config){
    const captcha=form.querySelector("[data-captcha]");
    try{
+    captcha.hidden=false;
     widget=window.turnstile.render(captcha,{sitekey:config.sitekey,action:"pact_inquiry",appearance:"always",callback:t=>{token=t;setButton()},"expired-callback":()=>{token="";setButton()},"error-callback":()=>{token="";setButton();showEmailFallback();status.textContent=tr("Please try the verification again, or contact us by WhatsApp or email.","يرجى إعادة التحقق أو التواصل عبر واتساب أو البريد.")}});
     directReady=true;captcha.hidden=false;button.hidden=false;help.textContent=tr("Enter your email and send your request directly. We will respond by email. Please do not submit confidential documents or sensitive details.","أدخل بريدك الإلكتروني وأرسل الطلب مباشرة. سنرد عليك بالبريد. لا ترسل مستندات أو تفاصيل سرية.");
     setButton();
+    setTimeout(()=>{if(!token&&!done&&!busy){showEmailFallback();status.textContent=tr("Complete the security check to submit directly. You can also use WhatsApp or email.","أكمل التحقق الأمني للإرسال المباشر، أو تواصل عبر واتساب أو البريد.");}},12000);
    }catch{captcha.hidden=true;unavailable()}
  }});
 });
