@@ -12,7 +12,14 @@ roots.forEach((root,i)=>{
  '<label for="pact-direct-email-'+i+'">بريدك الإلكتروني (للرد على طلبك)</label><input id="pact-direct-email-'+i+'" type="email" name="email" required autocomplete="email" maxlength="254" placeholder="name@example.com" dir="ltr"><p class="pact-small" data-help>جارٍ التحقق من خدمة الإرسال المباشر. لا ترسل مستندات أو معلومات سرية في المرحلة الأولى.</p><div data-captcha hidden></div><div class="pact-honeypot" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="pact-send-direct" type="submit" disabled>إرسال الطلب مباشرة إلى المكتب</button><p data-status role="status" aria-live="polite"></p>':
  '<label for="pact-direct-email-'+i+'">Your email address (for our reply)</label><input id="pact-direct-email-'+i+'" type="email" name="email" required autocomplete="email" maxlength="254" placeholder="name@example.com"><p class="pact-small" data-help>Checking direct submission availability. Please do not send confidential documents or sensitive information at this stage.</p><div data-captcha hidden></div><div class="pact-honeypot" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="pact-send-direct" type="submit" disabled>Send request directly to the firm</button><p data-status role="status" aria-live="polite"></p>';
  actions.before(form);
- const field=form.elements.email,button=form.querySelector("button"),status=form.querySelector("[data-status]"),help=form.querySelector("[data-help]");
+ if(notary && root.querySelector(".notary-extra")){
+   const extra=root.querySelector(".notary-extra");
+   const input=form.elements.email;
+   form.id="pact-notary-submit-"+i;
+   input.setAttribute("form",form.id);
+   extra.before(form.querySelector("label"),input);
+ }
+ const field=form.elements.namedItem("email"),button=form.querySelector("button"),status=form.querySelector("[data-status]"),help=form.querySelector("[data-help]");
  const showEmailFallback=()=>{mail.hidden=false;mail.style.display="";mail.textContent="contact@pactlawfirm.com";};
  mail.href="mailto:contact@pactlawfirm.com";if(notary){mail.hidden=true;mail.style.display="none";button.textContent=tr("Send notarization request","إرسال طلب توثيق");}else showEmailFallback();
  const requiredFields=()=>Array.from(root.querySelectorAll("[data-intake-required]")).filter(el=>!el.disabled&&!el.closest("fieldset[disabled]"));
@@ -41,7 +48,7 @@ roots.forEach((root,i)=>{
    try{
     captcha.hidden=false;
     widget=window.turnstile.render(captcha,{sitekey:config.sitekey,action:"pact_inquiry",appearance:"always",callback:t=>{token=t;setButton()},"expired-callback":()=>{token="";setButton()},"error-callback":()=>{token="";setButton();showEmailFallback();status.textContent=tr("Please try verification again or write to our email address.","يرجى إعادة التحقق أو مراسلتنا بالبريد.")}});
-    directReady=true;captcha.hidden=false;button.hidden=false;help.textContent=notary?tr("Submit the requested ID numbers through this form only. Do not send ID images or additional confidential documents.","أرسل الأرقام الشخصية المطلوبة عبر هذا النموذج فقط. لا ترسل صور الهويات أو مستندات سرية إضافية."):tr("Enter your email and send your request directly. We will respond by email. Please do not submit confidential documents or sensitive details.","أدخل بريدك الإلكتروني وأرسل الطلب مباشرة. سنرد عليك بالبريد. لا ترسل مستندات أو تفاصيل سرية.");
+    directReady=true;captcha.hidden=false;button.hidden=false;help.textContent=notary?tr("Extra details are optional. Please do not send ID images.","البيانات الإضافية اختيارية. يرجى عدم إرسال صور الهويات."):tr("Enter your email and send your request directly. We will respond by email. Please do not submit confidential documents or sensitive details.","أدخل بريدك الإلكتروني وأرسل الطلب مباشرة. سنرد عليك بالبريد. لا ترسل مستندات أو تفاصيل سرية.");
     setButton();
     setTimeout(()=>{if(!token&&!done&&!busy){showEmailFallback();status.textContent=tr("Complete the security check to submit directly, or write to our email address.","أكمل التحقق الأمني للإرسال المباشر، أو راسلنا بالبريد.");}},12000);
    }catch{captcha.hidden=true;unavailable()}
